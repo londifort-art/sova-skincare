@@ -2652,3 +2652,13 @@ body.modal-open {
   .highlight-item { margin: 6px 0; padding: 18px 12px; }
   .price-item::before { inset-inline: 0; }
 }
+
+/* Consultation and mobile booking */
+.consultation-card { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 32px; padding: clamp(24px, 4vw, 44px); border: 1px solid rgba(141,118,97,.2); border-radius: var(--radius-lg); background: var(--cream); }
+.consultation-card h3 { margin: 8px 0 12px; font-family: var(--font-heading); font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.2; }
+.consultation-card p { max-width: 620px; margin: 0; line-height: 1.7; }
+.consultation-card .btn { flex-shrink: 0; text-align: center; }
+.footer-company { margin: 0 0 14px; line-height: 1.7; }
+.mobile-fab { width: auto; height: auto; min-height: 48px; max-width: calc(100vw - 40px); padding: 12px 18px; border-radius: 999px; font-size: .82rem; font-weight: 600; line-height: 1.2; text-align: center; bottom: max(20px, env(safe-area-inset-bottom)); }
+.mobile-fab::before { border-radius: inherit; animation: none; }
+@media (max-width: 700px) { .consultation-card { flex-direction: column; align-items: flex-start; gap: 20px; } .consultation-card .btn { width: 100%; justify-content: center; } }

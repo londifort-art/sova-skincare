@@ -6,6 +6,12 @@ function setLanguage(lang) {
   localStorage.setItem('sova-lang', lang);
   document.documentElement.lang = lang;
 
+  const locationPhoto = document.querySelector('.location-photo');
+  const locationPhotos = { en: 'images/building-en.webp', lv: 'images/building-lv.webp', ru: 'images/building.webp' };
+  if (locationPhoto && locationPhotos[lang]) {
+    locationPhoto.setAttribute('src', locationPhotos[lang]);
+  }
+
   // Update all translatable elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');

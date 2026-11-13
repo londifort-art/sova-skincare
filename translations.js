@@ -1,5 +1,10 @@
 const translations = {
   en: {
+    "floating.book": "Online booking",
+    "consultation.label": "Personal guidance",
+    "consultation.title": "Skincare consultation with Karina",
+    "consultation.text": "Not sure where to start? Book a consultation and Karina will help you choose the right care and products for your skin.",
+    "consultation.book": "Book a consultation",
     "shop.discover": "Discover the brands",
     "shop.announcement": "Our online shop is opening soon",
     "hero.video.play": "Play video",
@@ -242,6 +247,11 @@ const translations = {
   },
 
   ru: {
+    "floating.book": "Онлайн-запись",
+    "consultation.label": "Индивидуальный подход",
+    "consultation.title": "Консультация с Кариной",
+    "consultation.text": "Не знаете, с чего начать? Запишитесь на консультацию: Карина поможет подобрать уход и средства, подходящие вашей коже.",
+    "consultation.book": "Записаться на консультацию",
     "shop.discover": "Посмотреть бренды",
     "shop.announcement": "Скоро открытие онлайн-магазина",
     "hero.video.play": "Включить видео",
@@ -484,6 +494,11 @@ const translations = {
   },
 
   lv: {
+    "floating.book": "Pieraksts tiešsaistē",
+    "consultation.label": "Individuāla pieeja",
+    "consultation.title": "Ādas kopšanas konsultācija ar Karīnu",
+    "consultation.text": "Nezināt, ar ko sākt? Piesakieties konsultācijai, un Karīna palīdzēs izvēlēties jūsu ādai piemērotu kopšanu un līdzekļus.",
+    "consultation.book": "Pieteikties konsultācijai",
     "shop.discover": "Iepazīt zīmolus",
     "shop.announcement": "Mūsu interneta veikals — drīzumā",
     "hero.video.play": "Atskaņot video",
