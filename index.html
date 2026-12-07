@@ -19,7 +19,7 @@
   <meta name="twitter:title" content="SOVA SKINCARE — Elevate Your Natural Beauty">
   <meta name="twitter:description" content="Advanced aesthetic treatments by medical professionals in the heart of Riga.">
   <meta name="twitter:image" content="https://sova-skincare.onrender.com/images/hero-bg.webp">
-  <link rel="stylesheet" href="styles.css?v=mobile-20261031">
+  <link rel="stylesheet" href="styles.css?v=20261208">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🦉</text></svg>">
 </head>
 <body>
@@ -65,10 +65,7 @@
 <section class="hero" id="hero">
   <div class="hero-bg">
     <img src="images/hero-poster.webp" alt="SOVA SKINCARE studio in Riga" loading="eager" fetchpriority="high" width="540" height="960">
-    <video id="heroVideo" class="hero-video" autoplay muted playsinline webkit-playsinline loop preload="metadata" poster="images/hero-poster.webp" aria-hidden="true">
-      <source src="media/hero-mobile-v2.mp4" media="(max-width: 768px)" type="video/mp4">
-      <source src="media/hero-desktop.mp4" type="video/mp4">
-    </video>
+    <video id="heroVideo" class="hero-video" muted playsinline webkit-playsinline loop preload="metadata" poster="images/hero-poster.webp" aria-hidden="true" data-src-mobile="media/hero-mobile-v2.mp4" data-src-desktop="media/hero-desktop-v2.mp4"></video>
   </div>
   <div class="hero-overlay"></div>
   <div class="container">
@@ -179,13 +176,18 @@
         </div>
       </div>
     </div>
-    <div class="consultation-card reveal">
-      <div>
+    <div class="consultation-block reveal">
+      <div class="consultation-intro">
         <span class="section-label" data-i18n="consultation.label">Personal guidance</span>
-        <h3 data-i18n="consultation.title">Skincare consultation with Karina</h3>
-        <p data-i18n="consultation.text">Not sure where to start? Book a consultation and Karina will help you choose the right care and products for your skin.</p>
+        <h3 data-i18n="consultation.title">Consultation and skin diagnostics with Karina</h3>
+        <p data-i18n="consultation.text">Not sure where to start? At a consultation Karina assesses your skin, answers your questions and builds a clear plan of treatments and home care.</p>
+        <a href="https://dikidi.net/1447376" target="_blank" rel="noopener" class="btn btn-primary"><span data-i18n="consultation.book">Book a consultation</span></a>
       </div>
-      <a href="https://dikidi.net/1447376" target="_blank" rel="noopener" class="btn btn-primary"><span data-i18n="consultation.book">Book a consultation</span></a>
+      <ol class="consultation-steps">
+        <li><span class="consultation-step-num">01</span><h4 data-i18n="consultation.step1.title">Consultation</h4><p data-i18n="consultation.step1.text">We talk through your goals, lifestyle and current routine, and answer every question about treatments.</p></li>
+        <li><span class="consultation-step-num">02</span><h4 data-i18n="consultation.step2.title">Skin diagnostics</h4><p data-i18n="consultation.step2.text">Karina assesses your skin type and condition: hydration, sensitivity, pigmentation and signs of ageing.</p></li>
+        <li><span class="consultation-step-num">03</span><h4 data-i18n="consultation.step3.title">Treatment plan</h4><p data-i18n="consultation.step3.text">You receive a personal plan of studio treatments and home-care recommendations, with a clear order and timing.</p></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -577,6 +579,14 @@
                 <span class="price-val">70 €</span>
               </div>
             </div>
+            <div class="price-item price-subscription">
+              <span class="price-name" data-i18n="price.app.micro_sub">Microcurrent Facial Therapy: subscription (6 treatments)</span>
+              <span class="price-dots"></span>
+              <div class="price-val-group">
+                <span class="price-old">420 €</span>
+                <span class="price-val">360 €</span>
+              </div>
+            </div>
             <div class="price-item">
               <span class="price-name" data-i18n="price.app.2">Facial Myostimulation</span>
               <button class="price-info-btn" type="button" aria-label="Procedure Info" data-procedure="app.2" title="Info">
@@ -598,6 +608,22 @@
                 <span class="price-val">60 €</span>
               </div>
             </div>
+            <div class="price-item price-subscription">
+              <span class="price-name" data-i18n="price.app.4">Multipolar RF Facial Lifting: subscription (6 treatments)</span>
+              <span class="price-dots"></span>
+              <div class="price-val-group">
+                <span class="price-old">360 €</span>
+                <span class="price-val">324 €</span>
+              </div>
+            </div>
+            <div class="price-item price-subscription">
+              <span class="price-name" data-i18n="price.app.5">Multipolar RF Facial Lifting: subscription (10 treatments)</span>
+              <span class="price-dots"></span>
+              <div class="price-val-group">
+                <span class="price-old">600 €</span>
+                <span class="price-val">510 €</span>
+              </div>
+            </div>
             <div class="price-item">
               <span class="price-name" data-i18n="price.app.rfboots">RF Facial Lifting + Vacuum Boots</span>
               <button class="price-info-btn" type="button" aria-label="Procedure Info" data-procedure="app.rfboots" title="Info">
@@ -606,20 +632,6 @@
               <span class="price-dots"></span>
               <div class="price-val-group">
                 <span class="price-val">75 €</span>
-              </div>
-            </div>
-            <div class="price-item">
-              <span class="price-name" data-i18n="price.app.4">Subscription (6 treatments)</span>
-              <span class="price-dots"></span>
-              <div class="price-val-group">
-                <span class="price-val">324 €</span>
-              </div>
-            </div>
-            <div class="price-item">
-              <span class="price-name" data-i18n="price.app.5">Subscription (10 treatments)</span>
-              <span class="price-dots"></span>
-              <div class="price-val-group">
-                <span class="price-val">510 €</span>
               </div>
             </div>
           </div>
@@ -914,13 +926,13 @@
               <div class="price-val-group"><span class="price-val">500 €</span></div>
             </div>
             <div class="price-item highlight-item price-package">
-              <span class="price-name" data-i18n="price.bmsg.pkg_complete">COMPLETE (10x Lipozero)</span>
+              <span class="price-name" data-i18n="price.bmsg.pkg_complete">COMPLETE (8x Lipozero)</span>
               <span class="price-desc-sub" data-i18n="price.bmsg.pkg_complete_desc">Maximum full-course effect, sustained toning and sculpting</span>
               <button class="price-info-btn" type="button" aria-label="Procedure Info" data-procedure="bmsg.pkg_complete" title="Info">
                     <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
                   </button>
               <span class="price-dots"></span>
-              <div class="price-val-group"><span class="price-val">520 €</span></div>
+              <div class="price-val-group"><span class="price-old">480 €</span><span class="price-val">392 €</span></div>
             </div>
             <div class="price-item">
               <span class="price-name" data-i18n="price.bmsg.12">Pressotherapy Vacuum Boots (30 min)</span>
@@ -1497,9 +1509,9 @@
   </div>
 </div>
 
-<script src="translations.js"></script>
-<script src="procedure-descriptions.js"></script>
+<script src="translations.js?v=20261208"></script>
+<script src="procedure-descriptions.js?v=20261208"></script>
 <script src="script.js?v=mobile-2"></script>
-<script src="hero-video.js?v=mobile-2"></script>
+<script src="hero-video.js?v=20261208"></script>
 </body>
 </html>

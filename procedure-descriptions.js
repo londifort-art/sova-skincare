@@ -3423,8 +3423,8 @@ const procedureDescriptions = {
   "bmsg.pkg_complete": {
     "ru": {
       "category": "Комплекты Lipozero",
-      "title": "Комплект COMPLETE (10x Lipozero)",
-      "summary": "Максимальный эффект при прохождении полного курса из 10 сеансов Lipozero. Глубокая реструктуризация жировой ткани, максимальное уменьшение объемов и мощный лифтинг.",
+      "title": "Комплект COMPLETE (8x Lipozero)",
+      "summary": "Максимальный эффект при прохождении полного курса из 8 сеансов Lipozero. Глубокая реструктуризация жировой ткани, максимальное уменьшение объемов и мощный лифтинг.",
       "benefits": [
         "Максимально возможная редукция жировых отложений без хирургии",
         "Полное выравнивание рельефа кожи и устранение целлюлита",
@@ -3433,7 +3433,7 @@ const procedureDescriptions = {
       ],
       "steps": [
         "Комплексная диагностика и планирование зон",
-        "10 сеансов Lipozero 5D по индивидуальному графику",
+        "8 сеансов Lipozero 5D по индивидуальному графику",
         "Промежуточные и итоговые замеры"
       ],
       "suitableFor": [
@@ -3442,8 +3442,8 @@ const procedureDescriptions = {
     },
     "lv": {
       "category": "Lipozero Komplekti",
-      "title": "Komplekts COMPLETE (10x Lipozero)",
-      "summary": "Maksimāls pilna kursa efekts, ilgstošs rezultāts un tonuss ar 10 Lipozero procedūrām vislabākajam iespējamam efektam.",
+      "title": "Komplekts COMPLETE (8x Lipozero)",
+      "summary": "Maksimāls pilna kursa efekts, ilgstošs rezultāts un tonuss ar 8 Lipozero procedūrām vislabākajam iespējamam efektam.",
       "benefits": [
         "Maksimāls apjoma zudums un silueta konturēšana",
         "Dziļa ādas struktūras atjaunošana",
@@ -3451,7 +3451,7 @@ const procedureDescriptions = {
       ],
       "steps": [
         "Individuāls kurss un mērījumi",
-        "10 Lipozero seansi",
+        "8 Lipozero seansi",
         "Rezultātu fiksācija"
       ],
       "suitableFor": [
@@ -3460,8 +3460,8 @@ const procedureDescriptions = {
     },
     "en": {
       "category": "Lipozero Sets",
-      "title": "Set COMPLETE (10x Lipozero)",
-      "summary": "The definitive full-course transformation. 10 comprehensive Lipozero 5D sessions provide the deepest adipocyte restructuring, maximum contour refinement, and skin tightening.",
+      "title": "Set COMPLETE (8x Lipozero)",
+      "summary": "The definitive full-course transformation. 8 comprehensive Lipozero 5D sessions provide the deepest adipocyte restructuring, maximum contour refinement, and skin tightening.",
       "benefits": [
         "Maximum non-invasive fat loss and circumference reduction",
         "Dramatic firming and dermal restructuring",

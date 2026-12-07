@@ -13,6 +13,14 @@
 
   const mayAutoplay = () => !reducedMotion.matches && !connection?.saveData;
   const shouldPlay = () => !manuallyPaused && (requestedByUser || mayAutoplay()) && !document.hidden && onScreen;
+  // Pick the file in script: some phone browsers ignore <source media>, which loaded the heavy desktop file.
+  const narrow = window.matchMedia('(max-width: 768px)');
+  const pickSource = () => {
+    const src = narrow.matches ? video.dataset.srcMobile : video.dataset.srcDesktop;
+    if (src && !video.currentSrc.endsWith(src)) { video.src = src; video.load(); }
+  };
+  pickSource();
+  narrow.addEventListener?.('change', () => { pickSource(); updatePlayback(); });
   video.defaultMuted = true;
   video.muted = true;
   video.playsInline = true;
