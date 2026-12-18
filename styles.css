@@ -1857,45 +1857,6 @@ body.modal-open {
   background: linear-gradient(135deg, var(--cream) 0%, var(--sage-light) 100%);
 }
 
-.location-photo-badges {
-  position: absolute;
-  bottom: 16px;
-  left: 16px;
-  right: 16px;
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.loc-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 8px 14px;
-  border-radius: 100px;
-  font-family: var(--font-body);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255,255,255,0.3);
-}
-.loc-badge svg {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
-}
-
-.loc-badge--entry {
-  background: rgba(176, 145, 158, 0.88);
-  color: var(--white);
-}
-.loc-badge--parking {
-  background: rgba(48, 39, 35, 0.82);
-  color: var(--white);
-}
-
 /* Address card */
 .location-address-card {
   display: flex;
@@ -1943,6 +1904,38 @@ body.modal-open {
   color: var(--sage-dark);
   font-weight: 500;
   margin-top: 2px;
+}
+
+/* Free parking note */
+.location-parking-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--white);
+  border: 1px solid rgba(182, 155, 166, 0.22);
+  border-radius: var(--radius-md);
+  padding: 16px 22px;
+  box-shadow: var(--shadow-sm);
+}
+.location-parking-note svg {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  stroke: var(--sage-dark);
+}
+.location-parking-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--charcoal);
+  margin-bottom: 2px;
+}
+.location-parking-note p {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--charcoal-light);
+  margin: 0;
 }
 
 /* Navigation buttons */
@@ -2048,11 +2041,6 @@ body.modal-open {
   .location-map-frame {
     min-height: 300px;
   }
-  .location-photo-badges {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
 }
 
 /* ===== FOOTER ===== */
@@ -2098,6 +2086,13 @@ body.modal-open {
   transition: color var(--transition);
 }
 .footer-col a:hover { color: var(--sage-light); }
+.footer-parking {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.55);
+  margin: -4px 0 12px;
+  max-width: 240px;
+}
 
 .footer-social {
   display: flex;
@@ -2534,12 +2529,10 @@ body.modal-open {
 .shop-link { display: inline-flex; gap: 24px; align-items: center; margin-top: 24px; padding: 8px 0; border-bottom: 1px solid var(--beige); font-size: .8rem; }
 .shop-link:hover { color: #E8DCD0; }
 .shop-link:focus-visible { outline-color: var(--ivory); }
-.shop-brands { margin-top: 64px; padding-top: 40px; border-top: 1px solid rgba(250,247,242,.25); display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 30px; align-items: center; text-align: center; }
+.shop-brands { margin-top: 64px; padding-top: 40px; border-top: 1px solid rgba(250,247,242,.25); display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 30px; align-items: center; text-align: center; }
 .shop-brands li { line-height: 1; }
 .brand-lira { font-family: Georgia, serif; font-size: 1.9rem; letter-spacing: .04em; }
 .brand-lira span, .brand-noon span { display: block; font-family: var(--font-body); font-size: .55rem; letter-spacing: .28em; margin-top: 10px; }
-.brand-medik { font-size: 1.8rem; font-weight: 400; letter-spacing: -.07em; }
-.brand-medik span { font-weight: 300; }
 .brand-noon { font-size: 1.7rem; font-weight: 500; letter-spacing: .15em; }
 .brand-genosys { font-size: 1.65rem; font-weight: 400; letter-spacing: -.03em; }
 .brand-meder { font-family: Georgia, serif; font-size: 1.8rem; }
@@ -2587,7 +2580,6 @@ body.modal-open {
   .shop-copy { max-width: none; }
   .shop-status { margin-bottom: 16px; font-size: 1rem; letter-spacing: .02em; }
   .shop-brands { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 36px 20px; margin-top: 40px; padding-top: 36px; }
-  .shop-brands li:last-child { grid-column: 1 / -1; }
   .price-card-header { text-align: left; }
   .price-slide-icon { display: none; }
 }
