@@ -8,8 +8,8 @@
   <meta property="og:site_name" content="SOVA SKINCARE">
   <meta property="og:title" content="SOVA SKINCARE — Elevate Your Natural Beauty">
   <meta property="og:description" content="Advanced aesthetic treatments by medical professionals in the heart of Riga.">
-  <meta property="og:image" content="https://sova-skincare.onrender.com/images/hero-bg.webp">
-  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image" content="https://sova-skincare.onrender.com/images/og-cover.jpg?v=20261218">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://sova-skincare.onrender.com/">
@@ -18,7 +18,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SOVA SKINCARE — Elevate Your Natural Beauty">
   <meta name="twitter:description" content="Advanced aesthetic treatments by medical professionals in the heart of Riga.">
-  <meta name="twitter:image" content="https://sova-skincare.onrender.com/images/hero-bg.webp">
+  <meta name="twitter:image" content="https://sova-skincare.onrender.com/images/og-cover.jpg?v=20261218">
   <link rel="stylesheet" href="styles.css?v=20261208">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🦉</text></svg>">
 </head>
@@ -101,8 +101,11 @@
 <!-- ===== SHOP OPENING ANNOUNCEMENT ===== -->
 <aside class="shop-announcement" aria-label="Online shop">
   <a href="#shop" class="container shop-announcement-link">
-    <span class="shop-announcement-text" data-i18n="shop.announcement">Our online shop is opening soon</span>
-    <span class="shop-announcement-action"><span data-i18n="shop.discover">Discover the brands</span><span aria-hidden="true">↗</span></span>
+    <span class="shop-announcement-main">
+      <span class="shop-announcement-tag"><span aria-hidden="true"></span>SOVA STORE</span>
+      <span class="shop-announcement-text" data-i18n="shop.announcement">Our online shop is opening soon</span>
+    </span>
+    <span class="shop-announcement-action"><span data-i18n="shop.discover">Discover the brands</span><span class="shop-announcement-arrow" aria-hidden="true">→</span></span>
   </a>
 </aside>
 
@@ -118,7 +121,7 @@
       <!-- Card 1: Facial -->
       <div class="service-card reveal reveal-delay-1 facial">
         <div class="service-card-img">
-          <img src="images/facial-studio-1200.webp" srcset="images/facial-studio-640.webp 640w, images/facial-studio-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1100px) calc((100vw - 68px) / 2), 380px" alt="SOVA SKINCARE professional skincare collection" loading="lazy" decoding="async" width="1200" height="1600">
+          <img src="images/facial-studio-1200.webp?v=20261218" srcset="images/facial-studio-640.webp?v=20261218 640w, images/facial-studio-1200.webp?v=20261218 1200w" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1100px) calc((100vw - 68px) / 2), 380px" alt="Facial massage at SOVA SKINCARE" loading="lazy" decoding="async" width="1200" height="1600">
         </div>
         <div class="service-card-overlay"></div>
         <div class="service-card-content">
@@ -1107,24 +1110,55 @@
 <!-- ===== ONLINE SHOP · COMING SOON ===== -->
 <section class="shop-section" id="shop" aria-labelledby="shopTitle">
   <div class="container">
-    <div class="shop-intro reveal">
-      <div>
+    <div class="shop-intro">
+      <div class="shop-copy reveal">
         <span class="section-label" data-i18n="shop.label">SOVA selection</span>
         <h2 class="section-title" id="shopTitle" data-i18n="shop.title">Online shop.<br><em>Coming soon.</em></h2>
-      </div>
-      <div class="shop-copy">
         <span class="shop-status"><span aria-hidden="true"></span><span data-i18n="shop.status">Professional skincare, soon online</span></span>
         <p data-i18n="shop.description">The professional skincare brands we offer at SOVA will soon be available in our online shop. Until then, our team can help you choose your home care at the studio.</p>
-        <a class="shop-link" href="#contact"><span data-i18n="shop.contact">Ask about skincare</span><span aria-hidden="true">↗</span></a>
+        <a class="btn btn-white shop-link" href="#contact"><span data-i18n="shop.contact">Ask about skincare</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="shop-visual reveal" aria-hidden="true">
+        <div class="shop-card shop-card-back"></div>
+        <div class="shop-card shop-card-front">
+          <span class="shop-card-soon" data-i18n="shop.card.soon">Soon</span>
+          <span class="shop-card-word">SOVA</span>
+          <span class="shop-card-sub">STORE</span>
+          <span class="shop-card-rule"></span>
+          <span class="shop-card-meta" data-i18n="shop.card.meta">Professional skincare · Riga</span>
+        </div>
       </div>
     </div>
-    <ul class="shop-brands reveal" aria-label="Skincare brands">
-      <li class="brand-lira">LIRA <span>CLINICAL</span></li>
-      <li class="brand-medik">Medik<span>8</span></li>
-      <li class="brand-noon">NOON <span>AESTHETICS</span></li>
-      <li class="brand-genosys">Genosys</li>
-      <li class="brand-meder">Meder <span>beauty Science</span></li>
+    <p class="shop-gifts-label reveal" data-i18n="shop.extras">What you will find in the shop</p>
+    <ul class="shop-gifts reveal">
+      <li>
+        <span class="shop-gift-num" aria-hidden="true">01</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 3h6v3H9z"/><path d="M8 6h8l1 3v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9z"/><path d="M7 12h10"/></svg>
+        <h3 data-i18n="shop.care.title">Home skincare</h3>
+        <p data-i18n="shop.care.text">The professional products we work with at the studio, chosen by Karina, delivered across Latvia.</p>
+      </li>
+      <li>
+        <span class="shop-gift-num" aria-hidden="true">02</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13"/><path d="M12 8c-1.5-3-5-3.5-5-1.5S10 8 12 8zm0 0c1.5-3 5-3.5 5-1.5S14 8 12 8z"/></svg>
+        <h3 data-i18n="shop.gift.title">Gift cards</h3>
+        <p data-i18n="shop.gift.text">Choose an amount and give a visit to SOVA. The card arrives by e-mail and can be used for any treatment at the studio.</p>
+      </li>
+      <li>
+        <span class="shop-gift-num" aria-hidden="true">03</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h6M7 14h4"/><circle cx="17" cy="12" r="2"/></svg>
+        <h3 data-i18n="shop.cert.title">Treatment certificates</h3>
+        <p data-i18n="shop.cert.text">Certificates and passes for SOVA treatments, bought online with a personal number sent by e-mail.</p>
+      </li>
     </ul>
+    <div class="shop-brands-wrap reveal">
+      <p class="shop-brands-label" data-i18n="shop.brands">Brands</p>
+      <ul class="shop-brands" aria-label="Skincare brands">
+        <li class="brand-lira">LIRA <span>CLINICAL</span></li>
+        <li class="brand-noon">NOON <span>AESTHETICS</span></li>
+        <li class="brand-genosys">Genosys</li>
+        <li class="brand-meder">Meder <span>beauty Science</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -1236,7 +1270,7 @@
         <div class="specialist-card reveal reveal-delay-2">
           <div class="specialist-photo-wrap">
             <img src="images/ariana.webp" alt="Ariana — Certified Cosmetologist" loading="lazy" class="specialist-photo" onerror="this.style.display='none'">
-            <div class="specialist-role-badge specialist-role-badge--dark" data-i18n="specialists.ariana.badge">Specialist</div>
+            <div class="specialist-role-badge specialist-role-badge--dark" data-i18n="specialists.ariana.badge">Certified specialist</div>
           </div>
           <div class="specialist-info">
             <div class="specialist-name-row">
@@ -1363,16 +1397,6 @@
       <div class="location-info reveal">
         <div class="location-photo-wrap">
           <img src="images/building-en.webp" alt="SOVA SKINCARE — Tallinas 95, Riga" class="location-photo" loading="lazy" width="1600" height="893">
-          <div class="location-photo-badges">
-            <div class="loc-badge loc-badge--entry">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 4h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3"/><polyline points="15,10 20,15 15,20"/><line x1="20" y1="15" x2="8" y2="15"/></svg>
-              <span data-i18n="location.entry">Entrance</span>
-            </div>
-            <div class="loc-badge loc-badge--parking">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
-              <span data-i18n="location.parking">Parking</span>
-            </div>
-          </div>
         </div>
 
         <div class="location-address-card">
@@ -1383,6 +1407,14 @@
             <div class="location-address-name">SOVA SKINCARE</div>
             <div class="location-address-street">Tallinas iela 95, Rīga, LV-1012</div>
             <div class="location-address-country" data-i18n="location.country">Latvia</div>
+          </div>
+        </div>
+
+        <div class="location-parking-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></svg>
+          <div>
+            <div class="location-parking-title" data-i18n="location.parkingTitle">Free parking for clients</div>
+            <p data-i18n="location.parkingNote">Parking is free for 3 hours. Just register your car at the studio.</p>
           </div>
         </div>
 
@@ -1446,6 +1478,7 @@
         <h4 data-i18n="footer.contact">Contact</h4>
         <p class="footer-company">SIA SOVA SKINCARE<br>Reģ. Nr. 40203469331</p>
         <a href="https://maps.google.com/?q=Tallinas+95+Riga+Latvia" target="_blank" rel="noopener">Tallinas 95, Rīga</a>
+        <p class="footer-parking" data-i18n="footer.parking">Free parking for clients for 3 hours (register your car at the studio)</p>
         <a href="https://www.instagram.com/sova_skincare/" target="_blank" rel="noopener">@sova_skincare</a>
         <a href="https://dikidi.net/1447376" target="_blank" rel="noopener" data-i18n="footer.book">Book Online</a>
         <div class="footer-social" style="margin-top: 8px;">
