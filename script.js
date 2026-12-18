@@ -382,6 +382,7 @@ if (floatingBookingButton && pricingSection) {
   const sync = () => {
     cards.forEach((card, i) => {
       card._anim?.cancel();
+      card._textAnim?.cancel();
       card.style.height = '';
       card.open = phone.matches ? i === 0 : true;
       card.classList.toggle('is-open', card.open);
@@ -398,11 +399,18 @@ if (floatingBookingButton && pricingSection) {
     card._anim?.cancel();
     if (opening) card.open = true;
     const to = opening ? card.scrollHeight : summary.offsetHeight;
-    card._anim = card.animate({ height: [from + 'px', to + 'px'] }, { duration: 380, easing: EASE });
-    text?.animate(opening
+    card._textAnim?.cancel();
+    // fill: 'forwards' keeps the last frame until we finish, so the closed card never
+    // jumps back to full height (and shows its text) for a frame.
+    card._anim = card.animate({ height: [from + 'px', to + 'px'] }, { duration: 380, easing: EASE, fill: 'forwards' });
+    card._textAnim = text?.animate(opening
       ? { opacity: [0, .85], transform: ['translateY(-6px)', 'none'] }
-      : { opacity: [.85, 0] }, { duration: opening ? 380 : 220, easing: EASE });
-    card._anim.onfinish = () => { if (!opening) card.open = false; card._anim = null; };
+      : { opacity: [.85, 0] }, { duration: opening ? 380 : 220, easing: EASE, fill: 'forwards' });
+    card._anim.onfinish = () => {
+      if (!opening) card.open = false;
+      card._anim.cancel(); card._anim = null;
+      card._textAnim?.cancel(); card._textAnim = null;
+    };
   };
   cards.forEach(card => card.querySelector('summary').addEventListener('click', e => {
     e.preventDefault();
