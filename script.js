@@ -370,3 +370,21 @@ if (floatingBookingButton && pricingSection) {
     floatingBookingButton.classList.toggle('is-hidden-for-prices', entries[0].isIntersecting);
   }).observe(pricingSection);
 }
+
+// Shop "what you will find" cards: always open on desktop/tablet; on phones tap to open (first one open).
+(() => {
+  const cards = [...document.querySelectorAll('.shop-gift')];
+  if (!cards.length) return;
+  const phone = window.matchMedia('(max-width: 600px)');
+  const sync = () => {
+    cards.forEach((card, i) => {
+      card.open = phone.matches ? i === 0 : true;
+      card.querySelector('summary').tabIndex = phone.matches ? 0 : -1;
+    });
+  };
+  cards.forEach(card => card.querySelector('summary').addEventListener('click', e => {
+    if (!phone.matches) e.preventDefault();
+  }));
+  sync();
+  phone.addEventListener('change', sync);
+})();
