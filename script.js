@@ -371,19 +371,42 @@ if (floatingBookingButton && pricingSection) {
   }).observe(pricingSection);
 }
 
-// Shop "what you will find" cards: always open on desktop/tablet; on phones tap to open (first one open).
+// Shop "what you will find" cards: always open on desktop/tablet; on phones tap to open (first one open)
+// with a smooth slide of the description.
 (() => {
   const cards = [...document.querySelectorAll('.shop-gift')];
   if (!cards.length) return;
   const phone = window.matchMedia('(max-width: 600px)');
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const EASE = 'cubic-bezier(.25, .46, .45, .94)';
   const sync = () => {
     cards.forEach((card, i) => {
+      card._anim?.cancel();
+      card.style.height = '';
       card.open = phone.matches ? i === 0 : true;
+      card.classList.toggle('is-open', card.open);
       card.querySelector('summary').tabIndex = phone.matches ? 0 : -1;
     });
   };
+  const toggle = card => {
+    const summary = card.querySelector('summary');
+    const text = card.querySelector('p');
+    const opening = !card.classList.contains('is-open');
+    card.classList.toggle('is-open', opening);
+    if (calm.matches || !card.animate) { card.open = opening; return; }
+    const from = card.offsetHeight;
+    card._anim?.cancel();
+    if (opening) card.open = true;
+    const to = opening ? card.scrollHeight : summary.offsetHeight;
+    card._anim = card.animate({ height: [from + 'px', to + 'px'] }, { duration: 380, easing: EASE });
+    text?.animate(opening
+      ? { opacity: [0, .85], transform: ['translateY(-6px)', 'none'] }
+      : { opacity: [.85, 0] }, { duration: opening ? 380 : 220, easing: EASE });
+    card._anim.onfinish = () => { if (!opening) card.open = false; card._anim = null; };
+  };
   cards.forEach(card => card.querySelector('summary').addEventListener('click', e => {
-    if (!phone.matches) e.preventDefault();
+    e.preventDefault();
+    if (phone.matches) toggle(card);
   }));
   sync();
   phone.addEventListener('change', sync);
