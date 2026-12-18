@@ -101,8 +101,11 @@
 <!-- ===== SHOP OPENING ANNOUNCEMENT ===== -->
 <aside class="shop-announcement" aria-label="Online shop">
   <a href="#shop" class="container shop-announcement-link">
-    <span class="shop-announcement-text" data-i18n="shop.announcement">Our online shop is opening soon</span>
-    <span class="shop-announcement-action"><span data-i18n="shop.discover">Discover the brands</span><span aria-hidden="true">↗</span></span>
+    <span class="shop-announcement-main">
+      <span class="shop-announcement-tag"><span aria-hidden="true"></span>SOVA STORE</span>
+      <span class="shop-announcement-text" data-i18n="shop.announcement">Our online shop is opening soon</span>
+    </span>
+    <span class="shop-announcement-action"><span data-i18n="shop.discover">Discover the brands</span><span class="shop-announcement-arrow" aria-hidden="true">→</span></span>
   </a>
 </aside>
 
@@ -1107,34 +1110,55 @@
 <!-- ===== ONLINE SHOP · COMING SOON ===== -->
 <section class="shop-section" id="shop" aria-labelledby="shopTitle">
   <div class="container">
-    <div class="shop-intro reveal">
-      <div>
+    <div class="shop-intro">
+      <div class="shop-copy reveal">
         <span class="section-label" data-i18n="shop.label">SOVA selection</span>
         <h2 class="section-title" id="shopTitle" data-i18n="shop.title">Online shop.<br><em>Coming soon.</em></h2>
-      </div>
-      <div class="shop-copy">
         <span class="shop-status"><span aria-hidden="true"></span><span data-i18n="shop.status">Professional skincare, soon online</span></span>
         <p data-i18n="shop.description">The professional skincare brands we offer at SOVA will soon be available in our online shop. Until then, our team can help you choose your home care at the studio.</p>
         <a class="shop-link" href="#contact"><span data-i18n="shop.contact">Ask about skincare</span><span aria-hidden="true">↗</span></a>
       </div>
+      <div class="shop-visual reveal" aria-hidden="true">
+        <div class="shop-card shop-card-back"></div>
+        <div class="shop-card shop-card-front">
+          <span class="shop-card-soon" data-i18n="shop.card.soon">Soon</span>
+          <span class="shop-card-word">SOVA</span>
+          <span class="shop-card-sub">STORE</span>
+          <span class="shop-card-rule"></span>
+          <span class="shop-card-meta" data-i18n="shop.card.meta">Professional skincare · Riga</span>
+        </div>
+      </div>
     </div>
-    <p class="shop-gifts-label reveal" data-i18n="shop.extras">Also coming to the online shop</p>
+    <p class="shop-gifts-label reveal" data-i18n="shop.extras">What you will find in the shop</p>
     <ul class="shop-gifts reveal">
       <li>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13"/><path d="M12 8c-1.5-3-5-3.5-5-1.5S10 8 12 8zm0 0c1.5-3 5-3.5 5-1.5S14 8 12 8z"/></svg>
-        <div><h3 data-i18n="shop.gift.title">Gift cards</h3><p data-i18n="shop.gift.text">Choose an amount and give a visit to SOVA. The card arrives by e-mail and can be used for any treatment at the studio.</p></div>
+        <span class="shop-gift-num" aria-hidden="true">01</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 3h6v3H9z"/><path d="M8 6h8l1 3v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9z"/><path d="M7 12h10"/></svg>
+        <h3 data-i18n="shop.care.title">Home skincare</h3>
+        <p data-i18n="shop.care.text">The professional products we work with at the studio, chosen by Karina, delivered across Latvia.</p>
       </li>
       <li>
+        <span class="shop-gift-num" aria-hidden="true">02</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13"/><path d="M12 8c-1.5-3-5-3.5-5-1.5S10 8 12 8zm0 0c1.5-3 5-3.5 5-1.5S14 8 12 8z"/></svg>
+        <h3 data-i18n="shop.gift.title">Gift cards</h3>
+        <p data-i18n="shop.gift.text">Choose an amount and give a visit to SOVA. The card arrives by e-mail and can be used for any treatment at the studio.</p>
+      </li>
+      <li>
+        <span class="shop-gift-num" aria-hidden="true">03</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h6M7 14h4"/><circle cx="17" cy="12" r="2"/></svg>
-        <div><h3 data-i18n="shop.cert.title">Treatment certificates</h3><p data-i18n="shop.cert.text">Certificates and passes for SOVA treatments, bought online with a personal number sent by e-mail.</p></div>
+        <h3 data-i18n="shop.cert.title">Treatment certificates</h3>
+        <p data-i18n="shop.cert.text">Certificates and passes for SOVA treatments, bought online with a personal number sent by e-mail.</p>
       </li>
     </ul>
-    <ul class="shop-brands reveal" aria-label="Skincare brands">
-      <li class="brand-lira">LIRA <span>CLINICAL</span></li>
-      <li class="brand-noon">NOON <span>AESTHETICS</span></li>
-      <li class="brand-genosys">Genosys</li>
-      <li class="brand-meder">Meder <span>beauty Science</span></li>
-    </ul>
+    <div class="shop-brands-wrap reveal">
+      <p class="shop-brands-label" data-i18n="shop.brands">Brands</p>
+      <ul class="shop-brands" aria-label="Skincare brands">
+        <li class="brand-lira">LIRA <span>CLINICAL</span></li>
+        <li class="brand-noon">NOON <span>AESTHETICS</span></li>
+        <li class="brand-genosys">Genosys</li>
+        <li class="brand-meder">Meder <span>beauty Science</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
