@@ -2663,8 +2663,8 @@ body.modal-open {
 .shop-status { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border: 1px solid rgba(250, 248, 244, .28); border-radius: 999px; font-size: .85rem; letter-spacing: .02em; line-height: 1.4; color: var(--ivory); margin-bottom: 22px; }
 .shop-status > span:first-child { background: #E8DCD0; }
 .shop-copy p { color: var(--ivory); font-size: 1.04rem; line-height: 1.85; opacity: .88; margin: 0; max-width: 500px; }
-.shop-link { display: inline-flex; gap: 14px; align-items: center; min-height: 48px; margin-top: 32px; padding: 0 26px; border-radius: 999px; background: var(--ivory); color: var(--taupe); font-size: .85rem; font-weight: 500; letter-spacing: .02em; transition: background-color .3s ease, transform .3s ease; }
-.shop-link:hover { background: #F1E9E1; color: var(--taupe); transform: translateY(-2px); }
+.shop-link { margin-top: 36px; color: var(--taupe); }
+.shop-link:hover { color: var(--taupe); }
 .shop-link:focus-visible { outline: 2px solid var(--ivory); outline-offset: 3px; }
 
 /* Card visual: the SOVA STORE card, like the gift cards sold in the shop */
@@ -2685,17 +2685,15 @@ body.modal-open {
 .shop-gifts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .shop-gifts li { position: relative; padding: 30px 28px 32px; border: 1px solid rgba(250, 248, 244, .18); border-radius: var(--radius-md); background: rgba(250, 248, 244, .04); transition: border-color .3s ease, background-color .3s ease, transform .3s ease; }
 .shop-gifts li:hover { border-color: rgba(250, 248, 244, .4); background: rgba(250, 248, 244, .07); transform: translateY(-3px); }
-.shop-gift-num { position: absolute; top: 26px; right: 28px; font-family: var(--font-heading); font-size: 1.1rem; color: rgba(232, 220, 208, .6); }
+.shop-gift-num { position: absolute; top: 24px; right: 28px; font-family: var(--font-heading); font-size: 2rem; line-height: 1; color: rgba(232, 220, 208, .45); }
 .shop-gifts svg { display: block; width: 30px; height: 30px; margin-bottom: 22px; color: #E8DCD0; }
-.shop-gifts h3 { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 400; color: var(--ivory); margin: 0 0 8px; line-height: 1.2; }
-.shop-gifts p { margin: 0; font-size: .92rem; line-height: 1.7; color: var(--ivory); opacity: .82; }
+.shop-gifts h3 { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 500; letter-spacing: -.02em; color: var(--ivory); margin: 0 0 10px; line-height: 1.2; }
+.shop-gifts p { margin: 0; font-size: .95rem; font-weight: 300; line-height: 1.75; color: var(--ivory); opacity: .85; }
 
 /* Brands row */
 .shop-brands-label { margin-top: 72px; }
-.shop-brands { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; text-align: center; border-block: 1px solid rgba(250, 248, 244, .18); }
-.shop-brands li { display: flex; flex-direction: column; justify-content: center; min-height: 128px; line-height: 1; transition: background-color .3s ease; }
-.shop-brands li + li { border-left: 1px solid rgba(250, 248, 244, .18); }
-.shop-brands li:hover { background: rgba(250, 248, 244, .04); }
+.shop-brands { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; text-align: center; }
+.shop-brands li { display: flex; flex-direction: column; justify-content: center; min-height: 112px; line-height: 1; }
 
 @media (max-width: 1100px) {
   .shop-intro { gap: 48px; }
@@ -2717,7 +2715,7 @@ body.modal-open {
   .shop-section .section-title { font-size: clamp(2.4rem, 11vw, 3.2rem); margin-bottom: 22px; }
   .shop-status { font-size: .8rem; }
   .shop-copy p { font-size: 1rem; line-height: 1.75; }
-  .shop-link { width: 100%; justify-content: center; margin-top: 26px; }
+  .shop-link { width: 100%; margin-top: 28px; padding-inline: 24px; }
   .shop-visual { width: 84%; margin: 8px auto 16px; }
   .shop-card { border-radius: 14px; }
   .shop-card-rule { margin: 12px 0 10px; }
@@ -2729,14 +2727,12 @@ body.modal-open {
   .shop-gifts { grid-template-columns: 1fr; gap: 12px; }
   .shop-gifts li { display: grid; grid-template-columns: 28px 1fr; column-gap: 16px; padding: 22px 20px; }
   .shop-gifts svg { grid-row: span 2; width: 26px; height: 26px; margin: 2px 0 0; }
-  .shop-gift-num { top: 22px; right: 20px; font-size: 1rem; }
+  .shop-gift-num { top: 20px; right: 20px; font-size: 1.6rem; }
   .shop-gifts h3 { font-size: 1.35rem; padding-right: 32px; }
 
   .shop-brands-label { margin-top: 48px; }
   .shop-brands { grid-template-columns: 1fr 1fr; }
-  .shop-brands li { min-height: 104px; }
-  .shop-brands li:nth-child(3) { border-left: 0; }
-  .shop-brands li:nth-child(n+3) { border-top: 1px solid rgba(250, 248, 244, .18); }
+  .shop-brands li { min-height: 96px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .shop-announcement-tag > span::after, .shop-status > span:first-child::after { display: none; }
