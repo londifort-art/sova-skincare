@@ -2666,3 +2666,18 @@ body.modal-open {
 .consultation-steps h4 { margin: 0 0 4px; font-family: var(--font-heading); font-size: 1.35rem; font-weight: 500; color: var(--charcoal); }
 .consultation-steps p { margin: 0; font-size: .92rem; line-height: 1.6; color: var(--charcoal-light); }
 @media (max-width: 900px) { .consultation-block { grid-template-columns: 1fr; } }
+
+/* Shop teaser: gift cards and treatment certificates */
+.shop-gifts-label { margin: 64px 0 18px; font-size: .75rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: #E8DCD0; }
+.shop-gifts { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.shop-gifts li { display: flex; gap: 18px; align-items: flex-start; padding: 24px 26px; border: 1px solid rgba(250,247,242,.22); border-radius: var(--radius-md); background: rgba(250,247,242,.05); }
+.shop-gifts svg { width: 30px; height: 30px; flex-shrink: 0; margin-top: 2px; color: #E8DCD0; }
+.shop-gifts h3 { font-family: var(--font-heading); font-size: 1.45rem; font-weight: 400; color: var(--ivory); margin: 0 0 6px; line-height: 1.2; }
+.shop-gifts p { margin: 0; font-size: .92rem; line-height: 1.7; color: var(--ivory); opacity: .85; }
+.shop-gifts + .shop-brands { margin-top: 48px; }
+@media (max-width: 600px) {
+  .shop-gifts-label { margin-top: 40px; }
+  .shop-gifts { grid-template-columns: 1fr; gap: 14px; }
+  .shop-gifts li { padding: 20px; gap: 14px; }
+  .shop-gifts + .shop-brands { margin-top: 36px; }
+}
