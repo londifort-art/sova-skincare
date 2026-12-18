@@ -2756,9 +2756,10 @@ body.modal-open {
   .shop-gift-toggle { display: block; position: relative; width: 32px; height: 32px; border: 1px solid rgba(250, 248, 244, .3); border-radius: 50%; transition: transform .3s ease, background-color .3s ease; }
   .shop-gift-toggle::before, .shop-gift-toggle::after { content: ""; position: absolute; top: 50%; left: 50%; width: 11px; height: 1.5px; margin: -.75px 0 0 -5.5px; background: var(--ivory); border-radius: 1px; transition: transform .3s ease; }
   .shop-gift-toggle::after { transform: rotate(90deg); }
-  .shop-gift[open] .shop-gift-toggle { background: rgba(250, 248, 244, .12); }
-  .shop-gift[open] .shop-gift-toggle::after { transform: rotate(0deg); }
-  .shop-gift p { padding: 0 20px 20px 60px; animation: shopGiftIn .35s ease; }
-  .shop-gifts li:has(.shop-gift[open]) { border-color: rgba(250, 248, 244, .34); background: rgba(250, 248, 244, .07); }
+  .shop-gift.is-open .shop-gift-toggle { background: rgba(250, 248, 244, .12); }
+  .shop-gift.is-open .shop-gift-toggle::after { transform: rotate(0deg); }
+  .shop-gift { overflow: hidden; }
+  .shop-gift p { padding: 0 20px 20px 60px; }
+  .shop-gifts li { transition: border-color .35s ease, background-color .35s ease; }
+  .shop-gifts li:has(.shop-gift.is-open) { border-color: rgba(250, 248, 244, .34); background: rgba(250, 248, 244, .07); }
 }
-@keyframes shopGiftIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: .85; transform: none; } }
