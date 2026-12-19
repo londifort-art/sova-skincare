@@ -2763,3 +2763,55 @@ body.modal-open {
   .shop-gifts li { transition: border-color .35s ease, background-color .35s ease; }
   .shop-gifts li:has(.shop-gift.is-open) { border-color: rgba(250, 248, 244, .34); background: rgba(250, 248, 244, .07); }
 }
+
+/* ===== Four treatment cards (Dec 2026): consultations is card 04 ===== */
+.services-grid { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.service-card-content { padding: 28px; }
+a.service-card { display: block; color: inherit; text-decoration: none; }
+.service-card.consult .service-card-img img { object-position: center 18%; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+@media (max-width: 1100px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .services-grid { grid-template-columns: 1fr; } .service-card.consult .service-card-img img { object-position: center 22%; } }
+
+/* ===== Passes & gift cards ===== */
+.passes-section { padding: 110px 0; background: var(--ivory); }
+.passes-header { text-align: center; max-width: 720px; margin: 0 auto 48px; }
+.passes-header .section-subtitle { margin: 0 auto; }
+.passes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.passes-card { display: flex; flex-direction: column; gap: 10px; padding: 28px 26px; background: #fff; border: 1px solid rgba(80, 52, 64, .12); border-radius: var(--radius-md); transition: transform .35s ease, box-shadow .35s ease; }
+.passes-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.passes-kicker { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--taupe, #8a7a72); }
+.passes-card h3 { margin: 0 0 6px; font-family: var(--font-heading); font-size: 1.45rem; font-weight: 500; color: var(--charcoal); line-height: 1.2; }
+.passes-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.passes-rows li { display: flex; align-items: baseline; gap: 8px; font-size: .92rem; color: var(--charcoal-light); }
+.passes-rows strong { color: var(--charcoal); font-weight: 600; white-space: nowrap; }
+.passes-dots { flex: 1; border-bottom: 1px dotted rgba(80, 52, 64, .3); transform: translateY(-4px); min-width: 12px; }
+.passes-card p { margin: 6px 0 0; font-size: .85rem; line-height: 1.6; color: var(--charcoal-light); }
+.passes-card-gift { background: #503440; border-color: #503440; }
+.passes-card-gift .passes-kicker, .passes-card-gift p, .passes-card-gift .passes-rows li { color: rgba(255,255,255,.75); }
+.passes-card-gift h3, .passes-card-gift .passes-rows strong { color: #fff; }
+.passes-card-gift .passes-dots { border-color: rgba(255,255,255,.3); }
+.passes-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; margin-top: 36px; }
+.passes-footer p { margin: 0; max-width: 560px; font-size: .95rem; line-height: 1.6; color: var(--charcoal-light); }
+.passes-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 768px) { .passes-section { padding: 64px 0; } .passes-header { margin-bottom: 32px; } .passes-actions, .passes-actions .btn { width: 100%; } .passes-actions .btn { justify-content: center; text-align: center; } }
+
+/* Nav with "Passes & cards": one line on desktop */
+@media (min-width: 1101px) {
+  .nav-links a { white-space: nowrap; }
+  .nav-links { gap: clamp(12px, 1.4vw, 26px); }
+}
+@media (min-width: 1101px) and (max-width: 1320px) {
+  .nav-links a { font-size: .7rem; letter-spacing: .04em; }
+  .nav-book { padding: 9px 18px !important; }
+  .navbar .container { gap: 14px; }
+}
+/* Passes: four pass cards in a row, the gift card as a wide plum band below */
+.passes-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.passes-card-gift { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.2fr); align-items: center; column-gap: 40px; }
+.passes-card-gift .passes-kicker { grid-column: 1; grid-row: 1; align-self: end; }
+.passes-card-gift h3 { grid-column: 1; grid-row: 2; align-self: start; }
+.passes-card-gift .passes-rows { grid-column: 2; grid-row: 1 / span 2; }
+.passes-card-gift p { grid-column: 3; grid-row: 1 / span 2; margin: 0; }
+@media (max-width: 1100px) { .passes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .passes-card-gift { grid-template-columns: 1fr 1fr; } .passes-card-gift p { grid-column: 1 / -1; grid-row: 3; margin-top: 14px; } }
+@media (max-width: 640px) { .passes-grid { grid-template-columns: 1fr; } .passes-card-gift { display: flex; } }
