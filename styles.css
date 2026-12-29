@@ -2650,6 +2650,8 @@ body.modal-open {
 .shop-announcement-tag > span::after, .shop-status > span:first-child::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: inherit; animation: shopPulse 2.4s ease-out infinite; }
 @keyframes shopPulse { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(2.8); opacity: 0; } }
 .shop-announcement-text { text-wrap: balance; color: #4E303D; font-weight: 500; font-family: var(--font-heading); font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.2; }
+.shop-announcement-copy { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; min-width: 0; }
+.shop-announcement-note { color: var(--taupe); font-size: .95rem; line-height: 1.5; }
 .shop-announcement-action { display: inline-flex; align-items: center; gap: 14px; flex-shrink: 0; font-size: .85rem; font-weight: 500; }
 .shop-announcement-arrow { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--taupe); color: var(--ivory); font-size: 1rem; transition: transform .3s ease, background-color .3s ease; }
 .shop-announcement-link:hover .shop-announcement-arrow { transform: translateX(4px); background: var(--sage-dark); }
@@ -2689,6 +2691,7 @@ body.modal-open {
 .shop-gifts li { position: relative; padding: 30px 28px 32px; border: 1px solid rgba(250, 248, 244, .18); border-radius: var(--radius-md); background: rgba(250, 248, 244, .04); transition: border-color .3s ease, background-color .3s ease, transform .3s ease; }
 .shop-gifts li:hover { border-color: rgba(250, 248, 244, .4); background: rgba(250, 248, 244, .07); transform: translateY(-3px); }
 .shop-gift-num { position: absolute; top: 24px; right: 28px; font-family: var(--font-heading); font-size: 2rem; line-height: 1; color: rgba(232, 220, 208, .45); }
+.shop-gift-soon { position: absolute; top: 28px; right: 28px; padding: 4px 12px; border: 1px solid rgba(250, 248, 244, .34); border-radius: 999px; font-size: .75rem; line-height: 1.5; color: var(--ivory); }
 .shop-gifts svg { display: block; width: 30px; height: 30px; margin-bottom: 22px; color: #E8DCD0; }
 .shop-gifts h3 { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 500; letter-spacing: -.02em; color: var(--ivory); margin: 0 0 10px; line-height: 1.2; }
 .shop-gifts p { margin: 0; font-size: .95rem; font-weight: 300; line-height: 1.75; color: var(--ivory); opacity: .85; }
@@ -2745,7 +2748,7 @@ body.modal-open {
   /* Third card fills the row: no empty gap */
   .shop-gifts li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .shop-gifts li:last-child:nth-child(odd) .shop-gift { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); column-gap: 40px; align-items: center; }
-  .shop-gifts li:last-child:nth-child(odd) p { padding-right: 48px; }
+  .shop-gifts li:last-child:nth-child(odd) p { padding-right: 104px; }
   .shop-gifts li:last-child:nth-child(odd) h3 { margin-bottom: 0; }
 }
 @media (max-width: 600px) {
@@ -2756,6 +2759,8 @@ body.modal-open {
   .shop-gifts svg { width: 24px; height: 24px; margin: 0; }
   .shop-gifts h3 { margin: 0; font-size: 1.32rem; }
   .shop-gift-num { display: none; }
+  .shop-gift summary:has(.shop-gift-soon) { grid-template-columns: 26px minmax(0, 1fr) auto auto; }
+  .shop-gift-soon { position: static; }
   .shop-gift-toggle { display: block; position: relative; width: 32px; height: 32px; border: 1px solid rgba(250, 248, 244, .3); border-radius: 50%; transition: transform .3s ease, background-color .3s ease; }
   .shop-gift-toggle::before, .shop-gift-toggle::after { content: ""; position: absolute; top: 50%; left: 50%; width: 11px; height: 1.5px; margin: -.75px 0 0 -5.5px; background: var(--ivory); border-radius: 1px; transition: transform .3s ease; }
   .shop-gift-toggle::after { transform: rotate(90deg); }
@@ -2818,3 +2823,6 @@ a.service-card { display: block; color: inherit; text-decoration: none; }
 .passes-card-gift p { grid-column: 3; grid-row: 1 / span 2; margin: 0; }
 @media (max-width: 1100px) { .passes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .passes-card-gift { grid-template-columns: 1fr 1fr; } .passes-card-gift p { grid-column: 1 / -1; grid-row: 3; margin-top: 14px; } }
 @media (max-width: 640px) { .passes-grid { grid-template-columns: 1fr; } .passes-card-gift { display: flex; } }
+
+.passes-footer p a { color: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.nowrap { white-space: nowrap; }
