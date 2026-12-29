@@ -12,6 +12,11 @@ function setLanguage(lang) {
     locationPhoto.setAttribute('src', locationPhotos[lang]);
   }
 
+  // The shop opens in the same language as this site
+  document.querySelectorAll('[data-shop-link]').forEach(link => {
+    link.href = `https://sovastore.lv/?lang=${lang}`;
+  });
+
   // Update all translatable elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
