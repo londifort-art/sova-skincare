@@ -2515,10 +2515,6 @@ body.modal-open {
 .navbar.scrolled::before { background: rgba(250,247,242,.96); }
 :focus-visible { outline: 2px solid var(--taupe); outline-offset: 5px; }
 .hero :focus-visible, .footer :focus-visible { outline-color: var(--white); }
-.brand-lira { font-family: Georgia, serif; font-size: 1.9rem; letter-spacing: .04em; }
-.brand-lira span, .brand-noon span { display: block; font-family: var(--font-body); font-size: .55rem; letter-spacing: .28em; margin-top: 10px; }
-.brand-noon { font-size: 1.7rem; font-weight: 500; letter-spacing: .15em; }
-.brand-genosys { font-size: 1.65rem; font-weight: 400; letter-spacing: -.03em; }
 .brand-meder { font-family: Georgia, serif; font-size: 1.8rem; }
 .brand-meder span { display: block; font-family: var(--font-body); font-size: .6rem; letter-spacing: .04em; margin-top: 10px; }
 .price-category-title, .price-card-title-group, .price-name, .price-name-col { min-width: 0; }
@@ -2698,8 +2694,11 @@ body.modal-open {
 
 /* Brands row */
 .shop-brands-label { margin-top: 72px; }
-.shop-brands { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; text-align: center; }
-.shop-brands li { display: flex; flex-direction: column; justify-content: center; min-height: 112px; line-height: 1; }
+.shop-brands { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; }
+.shop-brands li { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 25%; min-height: 124px; padding-inline: 12px; line-height: 1; }
+.shop-brands img { display: block; width: 100%; max-width: 156px; height: auto; }
+.shop-brands .shop-brand-lira-clinical { max-width: 104px; }
+.shop-brands .shop-brand-corthe { max-width: 134px; }
 
 @media (max-width: 1100px) {
   .shop-intro { gap: 48px; }
@@ -2731,8 +2730,10 @@ body.modal-open {
   .shop-gifts-label { margin-top: 56px; }
 
   .shop-brands-label { margin-top: 48px; }
-  .shop-brands { grid-template-columns: 1fr 1fr; }
-  .shop-brands li { min-height: 96px; }
+  .shop-brands li { width: 50%; min-height: 96px; }
+  .shop-brands img { max-width: 132px; }
+  .shop-brands .shop-brand-lira-clinical { max-width: 92px; }
+  .shop-brands .shop-brand-corthe { max-width: 116px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .shop-announcement-tag > span::after, .shop-status > span:first-child::after { display: none; }
