@@ -40,13 +40,40 @@ function setLanguage(lang) {
   // Update active state on switcher buttons
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
+    btn.setAttribute('aria-pressed', btn.dataset.lang === lang);
   });
+  moveLangThumb();
 
   // Re-render open procedure modal if active
   if (typeof updateModalContent === 'function') {
     updateModalContent();
   }
 
+}
+
+// The coloured thumb slides to the chosen language
+function moveLangThumb() {
+  document.querySelectorAll('.lang-switcher').forEach(box => {
+    const active = box.querySelector('.lang-btn.active');
+    if (!active || !active.offsetWidth) return;
+    let thumb = box.querySelector('.lang-thumb');
+    if (!thumb) {
+      thumb = document.createElement('span');
+      thumb.className = 'lang-thumb';
+      thumb.setAttribute('aria-hidden', 'true');
+      box.prepend(thumb);
+      box.classList.add('has-thumb');
+      // Button sizes change with the font and the screen, so keep the thumb in place without a slide
+      new ResizeObserver(() => {
+        thumb.classList.remove('is-ready');
+        moveLangThumb();
+      }).observe(box);
+    }
+    thumb.style.width = `${active.offsetWidth}px`;
+    thumb.style.height = `${active.offsetHeight}px`;
+    thumb.style.transform = `translate(${active.offsetLeft}px, ${active.offsetTop}px)`;
+    requestAnimationFrame(() => requestAnimationFrame(() => thumb.classList.add('is-ready')));
+  });
 }
 
 // Init language on load
