@@ -13,10 +13,7 @@ const translations = {
     "consultation.step4.title": "Follow-up and results",
     "consultation.step4.text": "Karina follows your progress between visits, checks the results and adjusts the treatments and home care when your skin changes.",
     "consultation.book": "Book a consultation",
-    "shop.discover": "Visit the shop",
     "shop.open": "Visit the shop",
-    "shop.announcement": "Our online shop is open",
-    "shop.announcement.note": "Gift cards and treatment passes",
     "hero.video.play": "Play video",
     "hero.video.pause": "Pause video",
     "shop.description": "Buy a gift card or a pass for SOVA treatments online. The personal number arrives by <span class='nowrap'>e-mail</span> right after payment. Professional home skincare will join the shop soon.",
@@ -77,11 +74,13 @@ const translations = {
 
     // Hero
     "hero.badge": "Riga, Latvia",
-    "hero.title": 'Elevate Your <em>Natural</em> Beauty',
-    "hero.subtitle": "Expert cosmetology & body modeling in the heart of Riga. Advanced aesthetic treatments by certified medical professionals.",
+    "hero.title": "Elevate your natural beauty",
+    "hero.subtitle": "Cosmetology and body modeling in the heart of Riga. Treatments by certified medical professionals.",
+    "hero.shop.title": "Our online shop <span class='nowrap'>SOVA STORE</span> is open",
+    "hero.shop.text": "Buy gift cards from 50 € and treatment passes from 220 € online. They arrive by <span class='nowrap'>e-mail</span> right after payment.",
+    "hero.shop.cta": "Buy online",
     "hero.cta": "Book an Appointment",
     "hero.cta2": "Explore Services",
-    "hero.scroll": "Scroll",
 
     // Services
     "services.label": "What We Offer",
@@ -313,10 +312,7 @@ const translations = {
     "consultation.step4.title": "Сопровождение и результат",
     "consultation.step4.text": "Карина ведёт вас между визитами, оценивает результат и корректирует процедуры и домашний уход, когда кожа меняется.",
     "consultation.book": "Записаться на консультацию",
-    "shop.discover": "Перейти в магазин",
     "shop.open": "Перейти в магазин",
-    "shop.announcement": "Онлайн-магазин открыт",
-    "shop.announcement.note": "Подарочные карты и абонементы",
     "hero.video.play": "Включить видео",
     "hero.video.pause": "Остановить видео",
     "shop.description": "Подарочную карту или абонемент на процедуры SOVA теперь можно купить онлайн. Личный номер придёт на <span class='nowrap'>e-mail</span> сразу после оплаты. Профессиональная косметика для дома скоро появится в магазине.",
@@ -377,11 +373,13 @@ const translations = {
 
     // Hero
     "hero.badge": "Рига, Латвия",
-    "hero.title": 'Раскройте Вашу <em>Естественную</em> Красоту',
-    "hero.subtitle": "Профессиональная косметология и моделирование тела в центре Риги. Передовые эстетические процедуры от сертифицированных медицинских специалистов.",
+    "hero.title": "Раскройте вашу естественную красоту",
+    "hero.subtitle": "Косметология и моделирование тела в центре Риги. Процедуры проводят сертифицированные медицинские специалисты.",
+    "hero.shop.title": "Онлайн-магазин <span class='nowrap'>SOVA STORE</span> уже открыт",
+    "hero.shop.text": "Подарочные карты от 50 € и абонементы от 220 € теперь можно купить онлайн. Придут на <span class='nowrap'>e-mail</span> сразу после оплаты.",
+    "hero.shop.cta": "Купить онлайн",
     "hero.cta": "Записаться на приём",
     "hero.cta2": "Наши услуги",
-    "hero.scroll": "Вниз",
 
     // Services
     "services.label": "Наши услуги",
@@ -613,10 +611,7 @@ const translations = {
     "consultation.step4.title": "Atbalsts un rezultāts",
     "consultation.step4.text": "Karina seko jūsu progresam starp vizītēm, novērtē rezultātu un pielāgo procedūras un mājas kopšanu, kad āda mainās.",
     "consultation.book": "Pieteikties konsultācijai",
-    "shop.discover": "Doties uz veikalu",
     "shop.open": "Doties uz veikalu",
-    "shop.announcement": "Mūsu interneta veikals ir atvērts",
-    "shop.announcement.note": "Dāvanu kartes un abonementi",
     "hero.video.play": "Atskaņot video",
     "hero.video.pause": "Apturēt video",
     "shop.description": "Dāvanu karti vai abonementu SOVA procedūrām tagad varat iegādāties tiešsaistē. Personīgais numurs tiks nosūtīts uz <span class='nowrap'>e-pastu</span> uzreiz pēc apmaksas. Profesionālā kosmētika kopšanai mājās veikalā būs pieejama drīzumā.",
@@ -677,11 +672,13 @@ const translations = {
 
     // Hero
     "hero.badge": "Rīga, Latvija",
-    "hero.title": 'Atklājiet Savu <em>Dabisko</em> Skaistumu',
-    "hero.subtitle": "Profesionāla kosmetoloģija un ķermeņa modelēšana Rīgas centrā. Modernas estētiskās procedūras no sertificētiem medicīnas speciālistiem.",
+    "hero.title": "Atklājiet savu dabisko skaistumu",
+    "hero.subtitle": "Kosmetoloģija un ķermeņa modelēšana Rīgas centrā. Procedūras veic sertificēti medicīnas speciālisti.",
+    "hero.shop.title": "Interneta veikals <span class='nowrap'>SOVA STORE</span> ir atvērts",
+    "hero.shop.text": "Dāvanu kartes no 50 € un abonementus no 220 € tagad varat iegādāties tiešsaistē. Tie tiks nosūtīti uz <span class='nowrap'>e-pastu</span> uzreiz pēc apmaksas.",
+    "hero.shop.cta": "Pirkt tiešsaistē",
     "hero.cta": "Pierakstīties vizītē",
     "hero.cta2": "Mūsu pakalpojumi",
-    "hero.scroll": "Uz leju",
 
     // Services
     "services.label": "Mūsu pakalpojumi",

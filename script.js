@@ -94,11 +94,6 @@ navLinks.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', closeMobileMenu);
 });
 
-// ===== HERO BG ZOOM =====
-window.addEventListener('load', () => {
-  document.querySelector('.hero-bg')?.classList.add('loaded');
-});
-
 // ===== SCROLL REVEAL =====
 const revealElements = document.querySelectorAll('.reveal');
 const revealObserver = new IntersectionObserver((entries) => {
@@ -367,14 +362,12 @@ document.addEventListener('DOMContentLoaded', () => {
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && navLinks.classList.contains('active')) { closeMobileMenu(); navToggle.focus(); } });
 window.matchMedia('(min-width: 1101px)').addEventListener('change', event => { if (event.matches) closeMobileMenu(); });
 
-// Keep the floating booking control from covering price names and package descriptions.
-const floatingBookingButton = document.querySelector('.mobile-fab');
-const pricingSection = document.getElementById('price');
-if (floatingBookingButton && pricingSection) {
-  new IntersectionObserver(entries => {
-    floatingBookingButton.classList.toggle('is-hidden-for-prices', entries[0].isIntersecting);
-  }).observe(pricingSection);
-}
+// Online booking: on tablets and phones the pill hides over the hero (it has its own button) and over the prices.
+const bookTab = document.getElementById('bookTab');
+[['hero', 'is-over-hero'], ['price', 'is-over-prices']].forEach(([id, cls]) => {
+  const section = document.getElementById(id);
+  if (bookTab && section) new IntersectionObserver(([e]) => bookTab.classList.toggle(cls, e.isIntersecting)).observe(section);
+});
 
 // Shop "what you will find" cards: always open on desktop/tablet; on phones tap to open (first one open)
 // with a smooth slide of the description.

@@ -19,7 +19,10 @@
   <meta name="twitter:title" content="SOVA SKINCARE — Elevate Your Natural Beauty">
   <meta name="twitter:description" content="Advanced aesthetic treatments by medical professionals in the heart of Riga.">
   <meta name="twitter:image" content="https://sova-skincare.onrender.com/images/og-cover.jpg?v=20261218">
-  <link rel="stylesheet" href="styles.css?v=20261229b">
+  <link rel="stylesheet" href="styles.css?v=20261230a">
+  <!-- New Year look: turns itself on from 1 December to 14 January -->
+  <script>(function(d){var m=d.getMonth();if(m===11||(m===0&&d.getDate()<15))document.documentElement.classList.add('newyear')})(new Date())</script>
+  <link rel="stylesheet" href="newyear.css?v=20261230a">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
@@ -68,27 +71,58 @@
 <!-- ===== HERO ===== -->
 <section class="hero" id="hero">
   <div class="hero-bg">
-    <img src="images/hero-poster.webp" alt="SOVA SKINCARE studio in Riga" loading="eager" fetchpriority="high" width="540" height="960">
+    <img src="images/hero-poster.webp" alt="" loading="eager" fetchpriority="high" width="540" height="960">
     <video id="heroVideo" class="hero-video" muted playsinline webkit-playsinline loop preload="metadata" poster="images/hero-poster.webp" aria-hidden="true" data-src-mobile="media/hero-mobile-v2.mp4" data-src-desktop="media/hero-desktop-v2.mp4"></video>
   </div>
-  <div class="hero-overlay"></div>
   <div class="container">
     <div class="hero-content">
-      <div class="hero-badge">
-        <span class="dot"></span>
-        <span data-i18n="hero.badge">Riga, Latvia</span>
+      <div class="hero-text">
+        <p class="hero-badge" id="heroBadge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="hero.badge">Riga, Latvia</span>
+        </p>
+        <h1>SOVA SKINCARE</h1>
+        <p class="hero-tagline" data-i18n="hero.title">Elevate your natural beauty</p>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Cosmetology and body modeling in the heart of Riga. Treatments by certified medical professionals.</p>
+        <div class="hero-actions">
+          <a href="https://dikidi.net/1447376" target="_blank" rel="noopener" class="btn btn-primary" id="hero-cta">
+            <span data-i18n="hero.cta">Book an Appointment</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#services" class="btn btn-outline"><span data-i18n="hero.cta2">Explore Services</span></a>
+        </div>
       </div>
-      <h1 data-i18n="hero.title">Elevate Your <em>Natural</em> Beauty</h1>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">Expert cosmetology & body modeling in the heart of Riga. Advanced aesthetic treatments by certified medical professionals.</p>
-      <div class="hero-actions">
-        <a href="https://dikidi.net/1447376" target="_blank" rel="noopener" class="btn btn-primary" id="hero-cta">
-          <span data-i18n="hero.cta">Book an Appointment</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-        <a href="#services" class="btn btn-outline" style="border-color: rgba(255,255,255,0.4); color: #fff;">
-          <span data-i18n="hero.cta2">Explore Services</span>
-        </a>
-      </div>
+      <a class="hero-shop" href="https://sovastore.lv/" data-shop-link target="_blank" rel="noopener">
+        <span class="hero-shop-title" data-i18n="hero.shop.title">Our online shop SOVA STORE is open</span>
+        <span class="hero-shop-text" data-i18n="hero.shop.text">Buy gift cards from 50 € and treatment passes from 220 € online. They arrive by e-mail right after payment.</span>
+        <span class="btn"><span data-i18n="hero.shop.cta">Buy online</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <span class="hero-cards" aria-hidden="true">
+          <svg class="hero-card hero-card-pass" viewBox="0 0 286 180">
+            <rect width="286" height="180" fill="#EFE7E9"/>
+            <text x="262" y="163" text-anchor="middle" style="font: 400 210px var(--font-heading)" fill="#503440" opacity=".07">S</text>
+            <svg x="22" y="18" width="86" height="36" viewBox="0 0 920 390" color="#503440"><use href="images/sova-logo.svg?v=vector-2#sova-mark"/></svg>
+            <text x="264" y="36" text-anchor="end" fill="#503440" data-i18n="passes.kicker">Pass</text>
+            <g fill="none" stroke="#503440" stroke-width="1.6"><circle cx="31" cy="148" r="8" fill="#503440"/><circle cx="56" cy="148" r="8" fill="#503440"/><circle cx="81" cy="148" r="8"/><circle cx="106" cy="148" r="8"/><circle cx="131" cy="148" r="8"/><circle cx="156" cy="148" r="8"/></g>
+          </svg>
+          <svg class="hero-card hero-card-gift" viewBox="0 0 286 180">
+            <defs>
+              <linearGradient id="hcPlum" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#74505F"/><stop offset=".55" stop-color="#503440"/><stop offset="1" stop-color="#3E2832"/></linearGradient>
+              <linearGradient id="hcGoldV" x1="0" x2="1"><stop offset="0" stop-color="#B08A50"/><stop offset=".45" stop-color="#EBD6A8"/><stop offset="1" stop-color="#B08A50"/></linearGradient>
+              <linearGradient id="hcGoldH" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#B08A50"/><stop offset=".45" stop-color="#EBD6A8"/><stop offset="1" stop-color="#B08A50"/></linearGradient>
+            </defs>
+            <rect width="286" height="180" fill="url(#hcPlum)"/>
+            <svg x="22" y="18" width="98" height="42" viewBox="0 0 920 390" color="#FAF8F4"><use href="images/sova-logo.svg?v=vector-2#sova-mark"/></svg>
+            <text x="22" y="156" fill="#FAF8F4" data-i18n="passes.gift.kicker">Gift card</text>
+            <rect y="88" width="286" height="15" fill="url(#hcGoldH)"/>
+            <rect x="196" width="15" height="180" fill="url(#hcGoldV)"/>
+            <g transform="translate(203.5 95)">
+              <path d="M-3 4-24 40l11-2 6 8L2 6ZM3 4l21 36-11-2-6 8L-2 6Z" fill="#B08A50"/>
+              <path d="M-4 0C-18-22-48-24-46-6s28 18 42 10Z" fill="url(#hcGoldH)"/><path d="M4 0C18-22 48-24 46-6S18 12 4 4Z" fill="url(#hcGoldH)"/>
+              <rect x="-7" y="-8" width="14" height="16" rx="5" fill="#EBD6A8"/>
+            </g>
+          </svg>
+        </span>
+      </a>
     </div>
   </div>
   <button class="hero-video-toggle" id="heroVideoToggle" type="button" aria-controls="heroVideo">
@@ -96,22 +130,7 @@
     <svg class="video-play-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="m8 4 12 8-12 8z"/></svg>
     <span data-i18n="hero.video.play">Play video</span>
   </button>
-  <div class="hero-scroll">
-    <span data-i18n="hero.scroll">Scroll</span>
-    <div class="scroll-line"></div>
-  </div>
 </section>
-
-<!-- ===== SHOP OPENING ANNOUNCEMENT ===== -->
-<aside class="shop-announcement" aria-label="Online shop">
-  <a href="https://sovastore.lv/" data-shop-link target="_blank" rel="noopener" class="container shop-announcement-link">
-    <span class="shop-announcement-main">
-      <span class="shop-announcement-tag"><span aria-hidden="true"></span>SOVA STORE</span>
-      <span class="shop-announcement-copy"><span class="shop-announcement-text" data-i18n="shop.announcement">Our online shop is open</span><span class="shop-announcement-note" data-i18n="shop.announcement.note">Gift cards and treatment passes</span></span>
-    </span>
-    <span class="shop-announcement-action"><span data-i18n="shop.discover">Visit the shop</span><span class="shop-announcement-arrow" aria-hidden="true">→</span></span>
-  </a>
-</aside>
 
 <!-- ===== SERVICES ===== -->
 <section class="services" id="services">
@@ -1592,8 +1611,8 @@
   </div>
 </footer>
 
-<!-- Floating mobile CTA -->
-<a href="https://dikidi.net/1447376" target="_blank" rel="noopener" class="mobile-fab" id="mobileFab"><span data-i18n="floating.book">Online booking</span></a>
+<!-- Online booking: edge tab on computers, pill on tablets and phones -->
+<a href="https://dikidi.net/1447376" target="_blank" rel="noopener" class="book-tab is-over-hero" id="bookTab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15.5l2 2 4-4"/></svg><span data-i18n="floating.book">Online booking</span></a>
 
 <!-- Procedure Details Modal -->
 <div class="procedure-modal-overlay" id="procedureModal" aria-hidden="true" role="dialog" aria-modal="true">
@@ -1639,9 +1658,10 @@
   </div>
 </div>
 
-<script src="translations.js?v=20261229a"></script>
+<script src="translations.js?v=20261230a"></script>
 <script src="procedure-descriptions.js?v=20261208"></script>
-<script src="script.js?v=20261229a"></script>
+<script src="script.js?v=20261230a"></script>
 <script src="hero-video.js?v=20261208"></script>
+<script src="newyear.js?v=20261230a"></script>
 </body>
 </html>
