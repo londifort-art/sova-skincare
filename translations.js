@@ -1,6 +1,6 @@
 const translations = {
   en: {
-    "floating.book": "Online <br>booking",
+    "floating.book": "Online booking",
     "consultation.label": "Personal guidance",
     "consultation.title": "Consultation and skin diagnostics with Karina",
     "consultation.text": "Not sure where to start? At a consultation Karina assesses your skin, answers your questions and builds a clear plan of treatments and home care.",
@@ -299,7 +299,7 @@ const translations = {
   },
 
   ru: {
-    "floating.book": "Онлайн-<br>запись",
+    "floating.book": "Онлайн-запись",
     "consultation.label": "Индивидуальный подход",
     "consultation.title": "Консультация и диагностика кожи с Кариной",
     "consultation.text": "Не знаете, с чего начать? На консультации Карина оценит состояние кожи, ответит на вопросы и составит понятный план процедур и домашнего ухода.",
@@ -598,7 +598,7 @@ const translations = {
   },
 
   lv: {
-    "floating.book": "Pieraksts <br>tiešsaistē",
+    "floating.book": "Pieraksts tiešsaistē",
     "consultation.label": "Individuāla pieeja",
     "consultation.title": "Konsultācija un ādas diagnostika ar Karinu",
     "consultation.text": "Nezināt, ar ko sākt? Konsultācijā Karina novērtēs ādas stāvokli, atbildēs uz jautājumiem un sastādīs skaidru procedūru un mājas kopšanas plānu.",
