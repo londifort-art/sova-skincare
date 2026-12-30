@@ -1,0 +1,4 @@
+# Only the settings are kept in git, never working files
+*
+!.gitignore
+!config.json
