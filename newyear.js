@@ -118,4 +118,79 @@
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; sync(); }).observe(hero);
   document.addEventListener('visibilitychange', sync);
   calm.addEventListener('change', sync);
+
+  /* Fireworks: a few seconds when the page opens, then the canvas is removed. None with reduced motion. */
+  const fireworks = () => {
+    if (calm.matches || scrollY > innerHeight * .5) return;
+    const sky = document.createElement('canvas');
+    sky.className = 'ny-fireworks';
+    sky.setAttribute('aria-hidden', 'true');
+    hero.append(sky);
+    const g = sky.getContext('2d');
+    const W = hero.clientWidth, H = Math.min(hero.clientHeight, innerHeight), phone = W <= 600;
+    const dpr = Math.min(1.5, devicePixelRatio || 1);
+    sky.style.height = H + 'px';
+    sky.width = W * dpr; sky.height = H * dpr;
+    g.scale(dpr, dpr);
+    g.lineCap = 'round';
+    g.globalCompositeOperation = 'lighter';
+    const palette = ['255,214,130', '255,240,214', '240,130,150', '222,170,200'];
+    // when it starts (s), where it opens (share of width and height), size
+    const shots = phone
+      ? [[0, .28, .24, .8], [.7, .74, .3, 1], [1.5, .45, .2, .9], [2.3, .2, .27, .8], [2.7, .8, .22, 1]]
+      : [[0, .66, .32, 1], [.6, .4, .24, .85], [1.2, .86, .26, 1.1], [1.9, .55, .4, .9], [2.5, .2, .28, .85], [2.9, .74, .22, 1.2], [3.2, .92, .42, .9]];
+    const count = phone ? 60 : 110, rise = .75, unit = phone ? 105 : Math.min(230, W * .15);
+    const rockets = shots.map(([at, x, y, k], n) => ({
+      // Dimmer behind the studio name, so it stays readable
+      dim: !phone && x < .5 ? .38 : 1,
+      at, x: x * W, y: y * H, from: x * W + rand(-40, 40),
+      sparks: Array.from({ length: count }, (_, i) => {
+        const angle = i / count * 6.283 + rand(-.06, .06), inner = i % 3 === 0;
+        return { angle, reach: unit * k * (inner ? rand(.35, .6) : rand(.85, 1.05)), life: rand(1.3, 1.9), color: palette[(n + (inner ? 1 : 0)) % 4] };
+      })
+    }));
+    const end = Math.max(...shots.map(s => s[0])) + rise + 2;
+    let time = 0, before = performance.now();
+    const place = (r, s, t) => {
+      const out = 1 - Math.exp(-3.2 * Math.max(0, t));
+      return [r.x + Math.cos(s.angle) * s.reach * out, r.y + Math.sin(s.angle) * s.reach * out + 34 * t * t];
+    };
+    const frame = now => {
+      time += Math.min(.05, (now - before) / 1000);
+      before = now;
+      g.clearRect(0, 0, W, H);
+      for (const r of rockets) {
+        const t = time - r.at;
+        if (t < 0) continue;
+        if (t < rise) {
+          const at = p => { const e = 1 - (1 - p) ** 2; return [r.from + (r.x - r.from) * e, H + (r.y - H) * e]; };
+          const p = t / rise, [x, y] = at(p), [x0, y0] = at(Math.max(0, p - .09));
+          g.strokeStyle = `rgba(255,226,170,${.8 * (1 - p * .5)})`;
+          g.lineWidth = 2;
+          g.beginPath(); g.moveTo(x0, y0); g.lineTo(x, y); g.stroke();
+          continue;
+        }
+        const b = t - rise;
+        if (b < .35) {
+          const glow = g.createRadialGradient(r.x, r.y, 0, r.x, r.y, unit * .7);
+          glow.addColorStop(0, `rgba(255,236,200,${.5 * r.dim * (1 - b / .35)})`);
+          glow.addColorStop(1, 'rgba(255,236,200,0)');
+          g.fillStyle = glow;
+          g.fillRect(r.x - unit, r.y - unit, unit * 2, unit * 2);
+        }
+        for (const s of r.sparks) {
+          const left = 1 - b / s.life;
+          if (left <= 0) continue;
+          const [x, y] = place(r, s, b), [x0, y0] = place(r, s, b - .18);
+          g.strokeStyle = `rgba(${s.color},${r.dim * Math.min(1, left * 1.4)})`;
+          g.lineWidth = 1 + left * 1.3;
+          g.beginPath(); g.moveTo(x0, y0); g.lineTo(x, y); g.stroke();
+        }
+      }
+      if (time < end) requestAnimationFrame(frame); else sky.remove();
+    };
+    requestAnimationFrame(frame);
+  };
+  if (document.readyState === 'complete') setTimeout(fireworks, 400);
+  else addEventListener('load', () => setTimeout(fireworks, 400));
 })();

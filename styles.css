@@ -122,7 +122,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
 }
 
 .btn-primary {
-  background: var(--charcoal);
+  background: var(--taupe);
   color: var(--white);
 }
 .btn-primary:hover {
@@ -137,7 +137,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
   border: 1.5px solid var(--charcoal);
 }
 .btn-outline:hover {
-  background: var(--charcoal);
+  background: var(--taupe);
   color: var(--white);
   transform: translateY(-2px);
 }
@@ -274,7 +274,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
   color: var(--charcoal) !important;
 }
 .navbar.scrolled .nav-book:hover {
-  background: var(--charcoal) !important;
+  background: var(--taupe) !important;
   color: var(--white) !important;
 }
 
@@ -296,8 +296,8 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
   background: var(--white);
   transition: var(--transition);
 }
-.navbar.scrolled .nav-toggle span { background: var(--charcoal); }
-.nav-toggle.active span { background: var(--charcoal); }
+.navbar.scrolled .nav-toggle span { background: var(--taupe); }
+.nav-toggle.active span { background: var(--taupe); }
 
 /* Hidden on desktop */
 .drawer-close { display: none; }
@@ -358,7 +358,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
 .service-card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(48, 39, 35, 0.85) 0%, rgba(48, 39, 35, 0.1) 60%);
+  background: linear-gradient(to top, rgba(62, 40, 50, 0.85) 0%, rgba(62, 40, 50, 0.1) 60%);
   transition: var(--transition);
 }
 .service-card:hover .service-card-overlay {
@@ -627,7 +627,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
   box-shadow: 0 2px 12px rgba(141, 97, 117, 0.35);
 }
 .specialist-role-badge--dark {
-  background: linear-gradient(135deg, var(--charcoal) 0%, var(--charcoal-light) 100%);
+  background: linear-gradient(135deg, var(--taupe) 0%, var(--gold) 100%);
   box-shadow: 0 2px 12px rgba(48, 39, 35, 0.35);
 }
 
@@ -871,7 +871,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
   box-shadow: 0 4px 12px rgba(160, 125, 139, 0.2);
 }
 .price-tab.active {
-  background: var(--charcoal);
+  background: var(--taupe);
   color: var(--white);
   border-color: var(--charcoal);
   box-shadow: 0 4px 16px rgba(48, 39, 35, 0.25);
@@ -960,7 +960,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
 
 .price-accordion-card.open .price-chevron {
   transform: rotate(180deg);
-  background: var(--charcoal);
+  background: var(--taupe);
 }
 .price-accordion-card.open .price-chevron svg {
   stroke: var(--white);
@@ -1218,7 +1218,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
 
 .price-promo-badge {
   display: inline-block;
-  background: var(--charcoal);
+  background: var(--taupe);
   color: var(--white);
   font-size: 0.68rem;
   font-weight: 700;
@@ -1395,7 +1395,7 @@ body.modal-open {
   box-shadow: 0 2px 8px rgba(48, 39, 35, 0.06);
 }
 .procedure-modal-close:hover {
-  background: var(--charcoal);
+  background: var(--taupe);
   color: #fff;
   transform: rotate(90deg) scale(1.05);
 }
@@ -1592,7 +1592,7 @@ body.modal-open {
 /* ===== TESTIMONIALS ===== */
 .testimonials {
   padding: 120px 0;
-  background: var(--charcoal);
+  background: var(--taupe);
   color: var(--white);
 }
 
@@ -1603,7 +1603,7 @@ body.modal-open {
 .testimonials-header .section-label { color: var(--sage-light); }
 .testimonials-header .section-title { color: var(--white); }
 .testimonials-header .section-subtitle {
-  color: rgba(255,255,255,0.5);
+  color: rgba(255,255,255,0.82);
   margin: 0 auto;
 }
 
@@ -1614,14 +1614,14 @@ body.modal-open {
 }
 
 .testimonial-card {
-  background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.18);
   border-radius: var(--radius-lg);
   padding: 40px 32px;
   transition: var(--transition);
 }
 .testimonial-card:hover {
-  background: rgba(255,255,255,0.07);
+  background: rgba(255,255,255,0.1);
   border-color: rgba(182, 155, 166, 0.3);
   transform: translateY(-4px);
 }
@@ -1634,13 +1634,13 @@ body.modal-open {
 .testimonial-stars svg {
   width: 16px;
   height: 16px;
-  fill: var(--gold);
+  fill: #EBD6A8;
 }
 
 .testimonial-text {
   font-size: 1rem;
   line-height: 1.8;
-  color: rgba(255,255,255,0.75);
+  color: rgba(255,255,255,0.92);
   font-weight: 300;
   margin-bottom: 28px;
   font-style: italic;
@@ -1655,7 +1655,7 @@ body.modal-open {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: var(--sage);
+  background: rgba(255,255,255,0.16);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1670,7 +1670,7 @@ body.modal-open {
 }
 .testimonial-role {
   font-size: 0.78rem;
-  color: rgba(255,255,255,0.4);
+  color: rgba(255,255,255,0.75);
 }
 
 /* ===== CTA SECTION ===== */
@@ -2102,11 +2102,11 @@ body.modal-open {
     gap: 0;
     transform: translateX(100%);
     transition: transform 0.4s cubic-bezier(0.32, 0.72, 0, 1);
-    box-shadow: -8px 0 40px rgba(48, 39, 35, 0.08);
     overflow-y: auto;
     align-items: stretch;
   }
   .nav-links.active {
+    box-shadow: -8px 0 40px rgba(48, 39, 35, 0.08);
     transform: translateX(0);
   }
 
@@ -2288,7 +2288,7 @@ body.modal-open {
 @media (hover: none) and (pointer: coarse) {
   .service-card-arrow { opacity: 1; transform: translate(0, 0); }
   .service-card-overlay {
-    background: linear-gradient(to top, rgba(48, 39, 35, 0.8) 0%, rgba(48, 39, 35, 0.05) 65%);
+    background: linear-gradient(to top, rgba(62, 40, 50, 0.8) 0%, rgba(62, 40, 50, 0.05) 65%);
   }
   .btn:hover { transform: none; }
   .btn:active { transform: scale(0.97); }
@@ -2302,8 +2302,8 @@ body.modal-open {
 .service-card.facial .service-card-img img { object-position: center 45%; }
 .service-card.injectables .service-card-img img { object-position: center 62%; }
 .service-card.body .service-card-img img { object-position: center 35%; }
-.service-card-overlay { background: linear-gradient(to top, rgba(48, 39, 35, .94) 0%, rgba(48, 39, 35, .62) 42%, rgba(48, 39, 35, .08) 100%); }
-.service-card:hover .service-card-overlay { background: linear-gradient(to top, rgba(48, 39, 35, .96) 0%, rgba(48, 39, 35, .7) 42%, rgba(48, 39, 35, .12) 100%); }
+.service-card-overlay { background: linear-gradient(to top, rgba(62, 40, 50, .94) 0%, rgba(62, 40, 50, .62) 42%, rgba(62, 40, 50, .08) 100%); }
+.service-card:hover .service-card-overlay { background: linear-gradient(to top, rgba(62, 40, 50, .96) 0%, rgba(62, 40, 50, .7) 42%, rgba(62, 40, 50, .12) 100%); }
 .brand-logo { display: block; width: 138px; height: auto; }
 .nav-logo { flex: 0 0 auto; }
 .navbar.scrolled .nav-logo { color: var(--taupe); }
@@ -2622,12 +2622,12 @@ a.service-card { display: block; color: inherit; text-decoration: none; }
 .nowrap { white-space: nowrap; }
 
 /* ===== HERO: studio name and shop on the left, vertical studio video on the right ===== */
-.hero { --video: 42%; position: relative; display: flex; align-items: center; min-height: max(720px, 100svh); overflow: hidden; background: var(--taupe); }
+.hero { --video: 54%; position: relative; display: flex; align-items: center; min-height: max(720px, 100svh); overflow: hidden; background: var(--taupe); }
 .hero-bg { position: absolute; inset: 0 0 0 auto; width: var(--video); }
 .hero-bg img, .hero-bg .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
 .hero-video[hidden] { display: none; }
-/* Keeps the menu readable while bright frames play */
-.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(62, 40, 50, .82) 0, rgba(62, 40, 50, .55) 90px, rgba(62, 40, 50, 0) 210px); }
+/* The left edge melts into the plum background; the top shade keeps the menu readable on bright frames */
+.hero-bg::after { content: ""; position: absolute; inset: 0 0 0 -1px; background: linear-gradient(90deg, #503440 0, rgba(80, 52, 64, .97) 7%, rgba(80, 52, 64, .86) 16%, rgba(80, 52, 64, .66) 26%, rgba(80, 52, 64, .4) 37%, rgba(80, 52, 64, .18) 48%, rgba(80, 52, 64, .05) 58%, rgba(80, 52, 64, 0) 66%), linear-gradient(180deg, rgba(62, 40, 50, .82) 0, rgba(62, 40, 50, .55) 90px, rgba(62, 40, 50, 0) 210px); }
 .hero .container { position: relative; z-index: 2; }
 .hero-content { padding: 124px 0 40px; }
 .hero-badge { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; font-size: .95rem; line-height: 1.4; color: var(--ivory); }
@@ -2698,19 +2698,25 @@ a.service-card { display: block; color: inherit; text-decoration: none; }
   .hero-video-toggle { top: 96px; right: 20px; bottom: auto; }
 }
 
-/* ===== ONLINE BOOKING: tab on the right edge on computers, pill on tablets and phones ===== */
-.book-tab { position: fixed; z-index: 999; display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--taupe); color: var(--white); border: 1px solid rgba(255, 255, 255, .45); font-size: .9rem; font-weight: 500; line-height: 1.2; box-shadow: 0 8px 28px rgba(48, 39, 35, .22); transition: background-color .25s ease, padding .25s ease, opacity .25s ease, visibility .25s ease; }
-.book-tab:hover { background: var(--sage-dark); }
+/* ===== ONLINE BOOKING: round button on computers, always on screen; pill on tablets and phones ===== */
+.book-tab { position: fixed; z-index: 999; display: inline-flex; align-items: center; justify-content: center; background: var(--taupe); color: var(--white); font-weight: 500; line-height: 1.2; text-align: center; }
 .book-tab svg { width: 20px; height: 20px; flex: none; }
-.book-tab:focus-visible { outline: 3px solid var(--beige); outline-offset: 3px; }
-@media (min-width: 1280px) {
-  /* The page margins are at least 60px here, so the tab never covers text */
-  .book-tab { right: 0; top: 50%; transform: translateY(-50%); writing-mode: vertical-rl; width: 52px; padding: 22px 0; border-right: 0; border-radius: 14px 0 0 14px; letter-spacing: .02em; }
-  .book-tab span { transform: rotate(180deg); }
-  .book-tab:hover { padding-block: 28px; }
+.book-tab:focus-visible { outline: 3px solid var(--beige); outline-offset: 4px; }
+@media (min-width: 1101px) {
+  .book-tab { right: 28px; bottom: 28px; flex-direction: column; gap: 7px; width: 120px; height: 120px; border: 4px solid var(--white); border-radius: 50%; font-size: .88rem; background: radial-gradient(circle at 32% 24%, #7D5768, var(--taupe) 62%); box-shadow: inset 0 0 0 5px var(--taupe), inset 0 0 0 6px #EBD6A8, 0 12px 34px rgba(30, 16, 23, .42); transition: transform .3s cubic-bezier(.25, .46, .45, .94); }
+  .book-tab svg { width: 28px; height: 28px; color: #EBD6A8; }
+  .book-tab:hover { transform: scale(1.07); }
+  .book-tab:active { transform: scale(.97); }
+  /* A soft ring leaves the button every few seconds to draw the eye */
+  .book-tab::after { content: ""; position: absolute; inset: -4px; border: 3px solid #B69BA6; border-radius: 50%; opacity: 0; pointer-events: none; animation: book-ring 4s ease-out infinite; }
+  .book-tab:hover::after { animation: none; }
+  .hero-video-toggle { right: 168px; bottom: 28px; }
 }
-@media (max-width: 1279px) {
-  .book-tab { left: 20px; bottom: max(20px, env(safe-area-inset-bottom)); min-height: 48px; max-width: calc(100vw - 40px); padding: 12px 20px; border-radius: 999px; }
+@keyframes book-ring { 0% { transform: scale(1); opacity: .9; } 40%, 100% { transform: scale(1.4); opacity: 0; } }
+@media (min-width: 1101px) and (max-width: 1500px) { .footer { padding-bottom: 72px; } .footer-bottom { padding-right: 140px; } }
+@media (max-width: 1100px) {
+  .book-tab { left: 20px; bottom: max(20px, env(safe-area-inset-bottom)); gap: 10px; min-height: 48px; max-width: calc(100vw - 40px); padding: 12px 20px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 999px; font-size: .9rem; box-shadow: 0 8px 28px rgba(48, 39, 35, .22); transition: opacity .25s ease, visibility .25s ease; }
+  .book-tab br { display: none; }
   /* Out of the way while the hero button is on screen or prices are being read */
   .book-tab.is-over-hero, .book-tab.is-over-prices { opacity: 0; visibility: hidden; }
 }
