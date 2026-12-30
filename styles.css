@@ -2703,16 +2703,16 @@ a.service-card { display: block; color: inherit; text-decoration: none; }
 .book-tab svg { width: 20px; height: 20px; flex: none; }
 .book-tab:focus-visible { outline: 3px solid var(--beige); outline-offset: 4px; }
 @media (min-width: 1101px) {
-  .book-tab { right: 28px; bottom: 28px; gap: 14px; min-height: 64px; padding: 8px 28px 8px 8px; border: 2px solid var(--white); font-size: 1.05rem; box-shadow: 0 10px 30px rgba(30, 16, 23, .32); transition: background-color .25s ease, transform .25s ease; }
+  .book-tab { right: 28px; bottom: 28px; gap: 14px; min-height: 64px; padding: 9px 30px 9px 9px; background: #6B4556; /* a shade lighter than the plum sections, so it stands out without an outline */ font-size: 1.05rem; box-shadow: 0 10px 30px rgba(30, 16, 23, .32); transition: background-color .25s ease, transform .25s ease; }
   .book-tab svg { width: 46px; height: 46px; padding: 11px; border-radius: 50%; background: var(--ivory); color: var(--taupe); }
   /* Two rings spread from the edge like ripples on water; the pill itself keeps its size */
-  .book-tab::before, .book-tab::after { content: ""; position: absolute; inset: -2px; border: 2px solid #B69BA6; border-radius: 999px; opacity: 0; pointer-events: none; animation: book-ripple 3.2s ease-out infinite; }
+  .book-tab::before, .book-tab::after { content: ""; position: absolute; inset: 0; border: 2px solid #B69BA6; border-radius: 999px; opacity: 0; pointer-events: none; animation: book-ripple 3.2s ease-out infinite; }
   .book-tab::after { animation-delay: .7s; }
-  .book-tab:hover { background: var(--sage-dark); transform: translateY(-3px); }
+  .book-tab:hover { background: #7A5263; transform: translateY(-3px); }
   .book-tab:active { transform: none; }
   .hero-video-toggle { top: 136px; right: 28px; bottom: auto; }
 }
-@keyframes book-ripple { 0% { inset: -2px; opacity: 0; } 8% { opacity: .95; } 65%, 100% { inset: -24px; opacity: 0; } }
+@keyframes book-ripple { 0% { inset: 0; opacity: 0; } 8% { opacity: .95; } 65%, 100% { inset: -24px; opacity: 0; } }
 /* Room for the pill beside the last line of the page */
 @media (min-width: 1101px) and (max-width: 1720px) { .footer { padding-bottom: 112px; } }
 @media (max-width: 1100px) {
