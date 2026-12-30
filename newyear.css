@@ -1,0 +1,39 @@
+/* New Year look, same family as SOVA STORE. Works only while <html> has the class "newyear"
+   (1 December to 14 January, set in index.html), so nothing has to be switched off by hand. */
+.ny-garland, .ny-baubles, .ny-snow { pointer-events: none; }
+
+/* Garland under the menu */
+.ny-garland { position: absolute; z-index: -1; left: 0; right: 0; top: 100%; height: 26px; margin-top: -4px; overflow: hidden; }
+.ny-garland svg { position: absolute; inset: 0 auto auto 0; display: block; }
+.ny-wire { fill: none; stroke: #B69BA6; stroke-opacity: .7; stroke-width: 1; }
+.ny-cap { fill: #CDBDA4; }
+.ny-dim { opacity: .55; }
+.ny-lit { animation: ny-glow 2.7s ease-in-out infinite alternate; }
+.ny-gold { fill: #EBCB83; filter: drop-shadow(0 0 4px rgba(235, 203, 131, .95)); }
+.ny-ivory { fill: #FFF6E6; filter: drop-shadow(0 0 4px rgba(255, 240, 214, .9)); }
+.ny-berry { fill: #D0606F; filter: drop-shadow(0 0 4px rgba(208, 96, 111, .8)); }
+.ny-mauve { fill: #C9A3B5; filter: drop-shadow(0 0 4px rgba(201, 163, 181, .8)); }
+.navbar.scrolled .ny-ivory { fill: #E9C9A6; }
+@keyframes ny-glow { from { opacity: 0; } to { opacity: 1; } }
+
+/* Snow over the first screen, behind the text and the shop panel */
+.ny-snow { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; }
+
+/* Baubles hanging from the garland beside the video edge */
+.ny-baubles { position: absolute; z-index: 1; top: 0; left: calc(100% - var(--video) + 26px); }
+.ny-bauble { position: absolute; top: 0; left: var(--x); display: flex; flex-direction: column; align-items: center; transform-origin: 50% 0; animation: ny-swing 5.5s ease-in-out infinite alternate; }
+.ny-thread { width: 1px; height: var(--len); background: linear-gradient(transparent 88px, #E5D3B0 110px); }
+.ny-bauble svg { width: var(--size); height: calc(var(--size) * 1.15); margin-top: -1px; filter: drop-shadow(0 6px 10px rgba(30, 16, 23, .3)); }
+@keyframes ny-swing { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+
+/* Snow lying on the lower part of the page */
+.newyear .footer { padding-top: 88px; }
+.newyear .footer::before { content: ""; position: absolute; inset: -1px 0 auto; height: 26px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 26' preserveAspectRatio='none'%3E%3Cpath d='M0 0H480V11C460 11 450 21 430 21S400 10 380 10 350 24 320 24 290 12 270 12 240 18 220 18 190 9 170 9 140 23 110 23 80 14 60 14 20 11 0 11Z' fill='%23FAF8F4'/%3E%3C/svg%3E") 0 0 / 480px 26px repeat-x; filter: drop-shadow(0 3px 4px rgba(30, 16, 23, .3)); }
+
+@media (max-width: 600px) {
+  .ny-baubles { left: auto; right: 164px; }
+  .ny-thread { height: calc(var(--len) - 26px); background: linear-gradient(transparent 66px, #E5D3B0 80px); }
+  .ny-bauble svg { width: calc(var(--size) * .8); height: calc(var(--size) * .92); }
+  .ny-bauble:nth-child(n+3) { display: none; }
+  .newyear .footer { padding-top: 72px; }
+}
