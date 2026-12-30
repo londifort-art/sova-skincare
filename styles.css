@@ -2698,25 +2698,21 @@ a.service-card { display: block; color: inherit; text-decoration: none; }
   .hero-video-toggle { top: 96px; right: 20px; bottom: auto; }
 }
 
-/* ===== ONLINE BOOKING: round button on computers, always on screen; pill on tablets and phones ===== */
-.book-tab { position: fixed; z-index: 999; display: inline-flex; align-items: center; justify-content: center; background: var(--taupe); color: var(--white); font-weight: 500; line-height: 1.2; text-align: center; }
+/* ===== ONLINE BOOKING: the same pill everywhere, larger and always on screen on computers ===== */
+.book-tab { position: fixed; z-index: 999; display: inline-flex; align-items: center; justify-content: center; background: var(--taupe); color: var(--white); border-radius: 999px; font-weight: 500; line-height: 1.2; }
 .book-tab svg { width: 20px; height: 20px; flex: none; }
 .book-tab:focus-visible { outline: 3px solid var(--beige); outline-offset: 4px; }
 @media (min-width: 1101px) {
-  .book-tab { right: 28px; bottom: 28px; flex-direction: column; gap: 7px; width: 120px; height: 120px; border: 4px solid var(--white); border-radius: 50%; font-size: .88rem; background: radial-gradient(circle at 32% 24%, #7D5768, var(--taupe) 62%); box-shadow: inset 0 0 0 5px var(--taupe), inset 0 0 0 6px #EBD6A8, 0 12px 34px rgba(30, 16, 23, .42); transition: transform .3s cubic-bezier(.25, .46, .45, .94); }
-  .book-tab svg { width: 28px; height: 28px; color: #EBD6A8; }
-  .book-tab:hover { transform: scale(1.07); }
-  .book-tab:active { transform: scale(.97); }
-  /* A soft ring leaves the button every few seconds to draw the eye */
-  .book-tab::after { content: ""; position: absolute; inset: -4px; border: 3px solid #B69BA6; border-radius: 50%; opacity: 0; pointer-events: none; animation: book-ring 4s ease-out infinite; }
-  .book-tab:hover::after { animation: none; }
-  .hero-video-toggle { right: 168px; bottom: 28px; }
+  .book-tab { right: 28px; bottom: 28px; gap: 14px; min-height: 64px; padding: 8px 28px 8px 8px; border: 2px solid var(--white); font-size: 1.05rem; box-shadow: 0 10px 30px rgba(30, 16, 23, .32); transition: background-color .25s ease, transform .25s ease; }
+  .book-tab svg { width: 46px; height: 46px; padding: 11px; border-radius: 50%; background: var(--ivory); color: var(--taupe); }
+  .book-tab:hover { background: var(--sage-dark); transform: translateY(-3px); }
+  .book-tab:active { transform: none; }
+  .hero-video-toggle { top: 136px; right: 28px; bottom: auto; }
 }
-@keyframes book-ring { 0% { transform: scale(1); opacity: .9; } 40%, 100% { transform: scale(1.4); opacity: 0; } }
-@media (min-width: 1101px) and (max-width: 1500px) { .footer { padding-bottom: 72px; } .footer-bottom { padding-right: 140px; } }
+/* Room for the pill beside the last line of the page */
+@media (min-width: 1101px) and (max-width: 1720px) { .footer { padding-bottom: 112px; } }
 @media (max-width: 1100px) {
-  .book-tab { left: 20px; bottom: max(20px, env(safe-area-inset-bottom)); gap: 10px; min-height: 48px; max-width: calc(100vw - 40px); padding: 12px 20px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 999px; font-size: .9rem; box-shadow: 0 8px 28px rgba(48, 39, 35, .22); transition: opacity .25s ease, visibility .25s ease; }
-  .book-tab br { display: none; }
+  .book-tab { left: 20px; bottom: max(20px, env(safe-area-inset-bottom)); gap: 10px; min-height: 48px; max-width: calc(100vw - 40px); padding: 12px 20px; border: 1px solid rgba(255, 255, 255, .45); font-size: .9rem; box-shadow: 0 8px 28px rgba(48, 39, 35, .22); transition: opacity .25s ease, visibility .25s ease; }
   /* Out of the way while the hero button is on screen or prices are being read */
   .book-tab.is-over-hero, .book-tab.is-over-prices { opacity: 0; visibility: hidden; }
 }
